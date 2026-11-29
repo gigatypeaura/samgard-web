@@ -148,7 +148,7 @@ button:focus-visible,
   background: #0a0a0a;
   color: #ffffff;
   border-image: linear-gradient(#0a0a0a 0 0) fill 0 // 0 100vmax;
-  padding: 4rem 0 3.6rem;
+  padding: 3.6rem 0;
   margin: -2rem 0 2.2rem;
 }
 
@@ -184,12 +184,6 @@ button:focus-visible,
 
 .hero a:focus-visible {
   outline-color: #ffffff;
-}
-
-.hero-logo {
-  height: 3.2rem;
-  width: auto;
-  margin: 0 0 1.25rem;
 }
 
 .wrap-narrow {
