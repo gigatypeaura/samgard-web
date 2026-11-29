@@ -29,6 +29,7 @@ const types = {
   ".ico": "image/x-icon",
   ".png": "image/png",
   ".webp": "image/webp",
+  ".webmanifest": "application/manifest+json",
 };
 
 function contentType(file) {

@@ -53,6 +53,7 @@ export function organizationNode() {
     name: SITE.name,
     legalName: SITE.name,
     url: SITE.url,
+    logo: `${SITE.url}/logo.png`,
     description: SITE.description,
     email: SITE.email,
     contactPoint: {

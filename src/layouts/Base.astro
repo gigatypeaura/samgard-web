@@ -3,7 +3,7 @@ import "../styles/global.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { jsonLd, organizationNode, webPageNode, websiteNode } from "../lib/jsonld";
-import { canonical } from "../lib/site";
+import { SITE, canonical } from "../lib/site";
 
 interface Props {
   title: string;
@@ -40,11 +40,18 @@ const structured = jsonLd([
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Samgard" />
     <meta property="og:locale" content="en_US" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={`${SITE.url}/og.png`} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Samgard" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`${SITE.url}/og.png`} />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#f3eee4" />
     <script type="application/ld+json" set:html={structured} />
   </head>

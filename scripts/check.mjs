@@ -327,6 +327,7 @@ try {
             fail(`${path} missing subOrganization`);
           }
           if (!Array.isArray(node.brand) || node.brand.length === 0) fail(`${path} missing brand`);
+          if (node.logo !== `${SITE_URL}/logo.png`) fail(`${path} organization logo ${node.logo}`);
         }
       }
       if (path.startsWith("/projects/") && !types.includes("FAQPage")) fail(`${path} missing FAQPage`);
@@ -340,6 +341,11 @@ try {
     const ogUrl = body.match(/property="og:url" content="([^"]+)"/);
     if (!ogUrl) fail(`${path} missing og:url`);
     else if (ogUrl[1] !== loc) fail(`${path} og:url ${ogUrl[1]} != ${loc}`);
+    if (!body.includes(`property="og:image" content="${SITE_URL}/og.png"`)) fail(`${path} missing og:image`);
+    if (!body.includes('property="og:image:width" content="1200"')) fail(`${path} missing og:image:width`);
+    if (!body.includes('property="og:image:height" content="630"')) fail(`${path} missing og:image:height`);
+    if (!body.includes('name="twitter:card" content="summary_large_image"')) fail(`${path} twitter card`);
+    if (!body.includes(`name="twitter:image" content="${SITE_URL}/og.png"`)) fail(`${path} missing twitter:image`);
     if (!body.includes('href="/favicon.ico"')) fail(`${path} missing favicon link`);
 
     const hrefs = [...body.matchAll(/href="([^"]+)"/g)].map((match) => match[1]);

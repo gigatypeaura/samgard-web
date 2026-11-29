@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "build": "node scripts/copy-brand.mjs && ASTRO_TELEMETRY_DISABLED=1 astro build",
     "start": "node server.js",
     "check": "node scripts/check.mjs"
   },

@@ -107,9 +107,9 @@ button:focus-visible,
   letter-spacing: -0.03em;
 }
 
-.wordmark svg {
-  width: 1.7rem;
-  height: 1.7rem;
+.wordmark img {
+  height: 2.65rem;
+  width: auto;
 }
 
 .nav ul,
@@ -340,8 +340,19 @@ section > .kicker {
 }
 
 .site-footer {
-  border-top: 1px solid var(--line);
-  background: #efe8db;
+  border-top: none;
+  background: #2f5d45;
+  color: #f3eee4;
+}
+
+.site-footer a,
+.site-footer .foot-nav a {
+  color: #f3eee4;
+}
+
+.site-footer a:hover,
+.site-footer .foot-nav a:hover {
+  color: #ffffff;
 }
 
 .foot-inner {
@@ -349,9 +360,12 @@ section > .kicker {
 }
 
 .foot-brand {
-  margin: 0;
-  font-size: 1.2rem;
-  color: var(--green);
+  margin: 0 0 0.8rem;
+}
+
+.foot-brand img {
+  height: 3.4rem;
+  width: auto;
 }
 
 .foot-nav {
