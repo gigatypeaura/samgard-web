@@ -1,6 +1,6 @@
 # Samgard
 
-The hub site for Samgard, the umbrella company behind the projects at [samgard.com](https://samgard.com).
+The hub site for Samgard, the umbrella company behind the projects at [www.samgard.com](https://www.samgard.com).
 
 Pages are static HTML. A small Node server serves the build and listens on `$PORT`.
 

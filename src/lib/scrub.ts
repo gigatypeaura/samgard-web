@@ -12,7 +12,7 @@ const PATTERNS = [
 
 /** Sentences that are internal notes, not public facts. */
 const INTERNAL_SENTENCE =
-  /idea ledger|house files|ideas map|internal list|internal notes|working files|this folder|\bcutover\b|railway account|domain renewal|roborent|30daypathtolight|dd poster|owner_head|owner \(internal\)|\bits own head\b|project heads|store head|\bthis head\b|github repository and railway/i;
+  /idea ledger|house files|ideas map|\bledger\b|internal list|internal notes|internal name|working files|this folder|\bcutover\b|\brailway\b|typed yes|domain renewal|roborent|30daypathtolight|dd poster|owner_head|owner \(internal\)|\bits own head\b|project heads|store head|\bthis head\b|github repository and railway/i;
 
 const UNLINKED_URL =
   /https?:\/\/(?:www\.)?(?:yournathealth\.com|healingontheway\.com|healingontheway\.org)\/?/gi;
@@ -31,6 +31,7 @@ function dropInternalSentences(text: string): string {
 /** Drop writer notes that leaked into source copy. Leave the topic out. */
 export function scrub(text: string): string {
   let out = text ?? "";
+  out = out.replace(/\s*\(the internal name is [^)]+\)/gi, "");
   for (const pattern of PATTERNS) out = out.replace(pattern, "");
   out = out.replace(UNLINKED_URL, (url) => url.replace(/^https?:\/\/(?:www\.)?/, "").replace(/\/$/, ""));
   out = dropInternalSentences(out);

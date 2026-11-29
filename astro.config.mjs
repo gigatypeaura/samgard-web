@@ -1,7 +1,8 @@
 import { defineConfig } from "astro/config";
+import { SITE_URL } from "./site.config.mjs";
 
 export default defineConfig({
-  site: "https://samgard.com",
+  site: SITE_URL,
   output: "static",
   trailingSlash: "never",
   build: {

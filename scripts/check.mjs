@@ -1,3 +1,4 @@
+import { SITE_URL } from "../site.config.mjs";
 import { spawn } from "node:child_process";
 import { readdir, readFile } from "node:fs/promises";
 import { extname, join } from "node:path";
@@ -32,6 +33,7 @@ const allowedHosts = new Set([
   "samgard.com",
   "www.samgard.com",
   "schema.org",
+  "www.sitemaps.org",
   "www.w3.org",
   "x.com",
   "memecorp.us",
@@ -65,6 +67,11 @@ const leaked = [
   "domain renewal",
   "30daypathtolight",
   "cutover",
+  "railway",
+  "typed yes",
+  "ledger",
+  "internal name",
+  "internal",
 ];
 
 const bots = [
@@ -144,6 +151,9 @@ function scanText(rel, text) {
   }
   if (/DOMAIN-STATUS|BUILD-NOTES|projects\.internal/i.test(text)) {
     fail(`${rel}: internal filename leaked`);
+  }
+  if (text.includes("https://samgard.com")) {
+    fail(`${rel}: apex URL; use ${SITE_URL}`);
   }
   const lines = text.split(/\n/);
   for (const kind of ["family", "child", "health", "phone", "address"]) {
@@ -225,24 +235,24 @@ try {
       fail(`robots.txt missing Allow for ${bot}`);
     }
   }
-  if (!robots.includes("Sitemap: https://samgard.com/sitemap.xml")) fail("robots.txt missing sitemap");
+  if (!robots.includes(`Sitemap: ${SITE_URL}/sitemap.xml`)) fail("robots.txt missing sitemap");
   if (!/User-agent:\s*\*\s+Allow:\s*\//.test(robots)) fail("robots.txt does not allow all");
 
   const sitemapRes = await fetch(`${base}/sitemap.xml`);
   const sitemap = await sitemapRes.text();
-  if (!sitemap.includes('xmlns="http://www.w3.org/2000/schemas/sitemap/0.9"')) fail("sitemap xmlns");
+  if (!sitemap.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"')) fail("sitemap xmlns");
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
   const expected = new Set([
-    "https://samgard.com/",
-    "https://samgard.com/about",
-    "https://samgard.com/projects",
-    "https://samgard.com/ventures",
-    "https://samgard.com/how-we-work",
-    "https://samgard.com/contact",
-    "https://samgard.com/faq",
-    "https://samgard.com/llms.txt",
-    "https://samgard.com/llms-full.txt",
-    ...projects.map((project) => `https://samgard.com/projects/${project.slug}`),
+    `${SITE_URL}/`,
+    `${SITE_URL}/about`,
+    `${SITE_URL}/projects`,
+    `${SITE_URL}/ventures`,
+    `${SITE_URL}/how-we-work`,
+    `${SITE_URL}/contact`,
+    `${SITE_URL}/faq`,
+    `${SITE_URL}/llms.txt`,
+    `${SITE_URL}/llms-full.txt`,
+    ...projects.map((project) => `${SITE_URL}/projects/${project.slug}`),
   ]);
   for (const loc of expected) {
     if (!locs.includes(loc)) fail(`sitemap missing ${loc}`);
@@ -327,6 +337,10 @@ try {
     if (!body.includes('property="og:title"') || !body.includes('property="og:description"')) {
       fail(`${path} missing Open Graph tags`);
     }
+    const ogUrl = body.match(/property="og:url" content="([^"]+)"/);
+    if (!ogUrl) fail(`${path} missing og:url`);
+    else if (ogUrl[1] !== loc) fail(`${path} og:url ${ogUrl[1]} != ${loc}`);
+    if (!body.includes('href="/favicon.ico"')) fail(`${path} missing favicon link`);
 
     const hrefs = [...body.matchAll(/href="([^"]+)"/g)].map((match) => match[1]);
     for (const href of hrefs) {
@@ -338,7 +352,7 @@ try {
       }
       let next;
       if (href.startsWith("/")) next = `${base}${href}`;
-      else if (href.startsWith("https://samgard.com")) next = `${base}${new URL(href).pathname}`;
+      else if (href.startsWith(SITE_URL)) next = `${base}${new URL(href).pathname}`;
       else continue;
       await checkUrl(next);
     }

@@ -1,6 +1,8 @@
+import { SITE_URL } from "../../site.config.mjs";
+
 export const SITE = {
   name: "Samgard",
-  url: "https://samgard.com",
+  url: SITE_URL,
   email: "admin@dogeanddollar.com",
   description:
     "Samgard is an umbrella company for a group of sites and projects, each with its own name.",
