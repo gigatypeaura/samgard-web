@@ -1,0 +1,27 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE, mailto } from "../lib/site";
+
+const description =
+  "Each project keeps its own name and, when it is ready, its own site. This Samgard site is the map, not a replacement for those sites.";
+---
+
+<Base title="How we work" description={description} path="/how-we-work">
+  <h1>How we work</h1>
+  <p>
+    Each project keeps its own name and, when it is ready, its own site. This Samgard site is the map, not a replacement
+    for those sites.
+  </p>
+  <p>
+    If a page here says a project is live, you can open the link. If it says building or parked, please treat it that
+    way. We would rather leave a gap than invent a launch.
+  </p>
+  <p>
+    We do not cold-call or send cold email. If you want to reach us, write to <a href={mailto()}>{SITE.email}</a>.
+    Someone will read it.
+  </p>
+  <p>We keep personal matters off this site. Public pages do not publish private contact details.</p>
+  <p>
+    Nothing is posted, sold, or changed on a live site until it has a clear yes from the person who owns the company.
+  </p>
+</Base>

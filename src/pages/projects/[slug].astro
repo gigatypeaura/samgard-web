@@ -1,0 +1,84 @@
+---
+import Base from "../../layouts/Base.astro";
+import { categoryLabel, statusLabel } from "../../lib/labels";
+import { breadcrumbList, faqPage } from "../../lib/jsonld";
+import { projects, type PublicProject } from "../../lib/projects";
+import { SITE, mailto, siteLabel } from "../../lib/site";
+
+export function getStaticPaths() {
+  return projects.map((project) => ({
+    params: { slug: project.slug },
+    props: { project },
+  }));
+}
+
+interface Props {
+  project: PublicProject;
+}
+
+const { project } = Astro.props;
+const path = `/projects/${project.slug}`;
+---
+
+<Base
+  title={project.name}
+  description={project.tagline}
+  path={path}
+  jsonLdExtra={[
+    faqPage(project),
+    breadcrumbList([
+      { name: "Home", path: "/" },
+      { name: "Projects", path: "/projects" },
+      { name: project.name, path },
+    ]),
+  ]}
+>
+  <article class="prose">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/projects">Projects</a></li>
+        <li aria-current="page">{project.name}</li>
+      </ol>
+    </nav>
+    <p class="card-meta">
+      <span class={`status status-${project.status}`}>{statusLabel(project.status)}</span>
+      <span class="category">{categoryLabel(project.category)}</span>
+    </p>
+    <h1>{project.name}</h1>
+    <p class="lede">{project.tagline}</p>
+    <p>{project.description}</p>
+    {
+      project.url && (
+        <p>
+          <a href={project.url} rel="noopener noreferrer">
+            {siteLabel(project.url)}
+          </a>
+        </p>
+      )
+    }
+    <h2>Facts</h2>
+    <ul>
+      {project.facts.map((fact) => <li>{fact}</li>)}
+    </ul>
+    <h2>Questions</h2>
+    <p>
+      <a href="/faq">All project questions</a>
+    </p>
+    <div class="faq">
+      {
+        project.faq.map((item) => (
+          <section>
+            <h3>{item.q}</h3>
+            <p>{item.a}</p>
+          </section>
+        ))
+      }
+    </div>
+    <h2>Roadmap</h2>
+    <p>{project.roadmap}</p>
+    <p class="contact-line">
+      Write to <a href={mailto()}>{SITE.email}</a>.
+    </p>
+  </article>
+</Base>

@@ -1,0 +1,15 @@
+---
+import Base from "../layouts/Base.astro";
+
+const description = "That page is not on this site.";
+---
+
+<Base title="Page not found" description={description} path="/404" robots="noindex, nofollow">
+  <h1>Page not found</h1>
+  <p>That page is not on this site.</p>
+  <p>
+    <a href="/">Home</a>
+    <span aria-hidden="true"> · </span>
+    <a href="/projects">Projects</a>
+  </p>
+</Base>

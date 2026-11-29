@@ -1,0 +1,40 @@
+---
+import Base from "../layouts/Base.astro";
+import { faqCollection } from "../lib/jsonld";
+import { projects } from "../lib/projects";
+
+const description = "Questions and answers for the public Samgard projects.";
+const items = projects.flatMap((project) =>
+  project.faq.map((item) => ({
+    name: `${project.name}: ${item.q}`,
+    text: item.a,
+  })),
+);
+---
+
+<Base title="Questions" description={description} path="/faq" jsonLdExtra={[faqCollection(items, "/faq")]}>
+  <h1>Questions</h1>
+  <p>
+    Answers for the public Samgard projects. The same questions sit on each
+    <a href="/projects">project page</a>, next to the facts.
+  </p>
+  {
+    projects.map((project) => (
+      <section>
+        <h2>
+          <a href={`/projects/${project.slug}`}>{project.name}</a>
+        </h2>
+        <div class="faq">
+          {project.faq.map((item) => (
+            <section>
+              <h3>
+                {project.name}: {item.q}
+              </h3>
+              <p>{item.a}</p>
+            </section>
+          ))}
+        </div>
+      </section>
+    ))
+  }
+</Base>

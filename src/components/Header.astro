@@ -1,0 +1,41 @@
+---
+import { NAV } from "../lib/site";
+
+interface Props {
+  path: string;
+}
+
+const { path } = Astro.props;
+
+function current(href: string): "page" | undefined {
+  if (href === "/projects" && (path === "/projects" || path.startsWith("/projects/"))) return "page";
+  if (path === href) return "page";
+  return undefined;
+}
+---
+
+<header class="site-header">
+  <div class="bar">
+    <a class="wordmark" href="/" aria-current={path === "/" ? "page" : undefined}>
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M5 26V14h22v12" fill="none" stroke="currentColor" stroke-width="1.8"></path>
+        <path d="M5 14 16 5l11 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+        <path d="M14 26v-7h4v7" fill="none" stroke="currentColor" stroke-width="1.8"></path>
+      </svg>
+      Samgard
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        {
+          NAV.map((item) => (
+            <li>
+              <a href={item.href} aria-current={current(item.href)}>
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</header>

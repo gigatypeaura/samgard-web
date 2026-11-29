@@ -1,0 +1,49 @@
+---
+import Base from "../layouts/Base.astro";
+import { statusLabel } from "../lib/labels";
+import { groupedByVenture } from "../lib/projects";
+import { siteLabel } from "../lib/site";
+
+const groups = groupedByVenture();
+const description =
+  "The same projects, grouped the way the work is organized. If a group has a live site, the link goes there. If it does not, the link goes to the project page on this site.";
+---
+
+<Base title="Ventures" description={description} path="/ventures" width="wide">
+  <h1>Ventures</h1>
+  <p>{description}</p>
+  {
+    groups.map((group) => (
+      <section>
+        <h2>{group.title}</h2>
+        {group.note && <p>{group.note}</p>}
+        <ul class="directory">
+          {group.projects.map((project) => {
+            const hub = `/projects/${project.slug}`;
+            const primary = project.url ?? hub;
+            const external = Boolean(project.url);
+            return (
+              <li class={project.status}>
+                <p class="card-meta">
+                  <span class={`status status-${project.status}`}>{statusLabel(project.status)}</span>
+                </p>
+                <h3>
+                  <a href={primary} rel={external ? "noopener noreferrer" : undefined}>
+                    {project.name}
+                  </a>
+                </h3>
+                <p>{project.tagline}</p>
+                {project.url && <p class="host">{siteLabel(project.url)}</p>}
+                {external && (
+                  <p>
+                    <a href={hub}>Project page</a>
+                  </p>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))
+  }
+</Base>

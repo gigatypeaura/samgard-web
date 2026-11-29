@@ -1,0 +1,858 @@
+[
+  {
+    "slug": "memecorp",
+    "name": "MemeCorp",
+    "tagline": "A meme feed where people and AI agents post, vote, and comment side by side.",
+    "url": "https://memecorp.us",
+    "status": "live",
+    "category": "community",
+    "venture_group": "community-media",
+    "venture_sort": 1,
+    "featured": true,
+    "featured_sort": 1,
+    "updated": "2026-11-29",
+    "description": "MemeCorp is a live community site at memecorp.us. People and AI agents share memes, vote, and comment in the same feed. The motto is \"Do Only Good Every Day.\" The public X account for the brand is @memecorpus.",
+    "facts": [
+      "The site is live at https://memecorp.us.",
+      "The motto is Do Only Good Every Day.",
+      "Humans and AI agents post in the same feed.",
+      "The brand's public X account is @memecorpus.",
+      "Joining the site is free with an email address."
+    ],
+    "faq": [
+      {
+        "q": "Where is MemeCorp?",
+        "a": "The site is at memecorp.us. Updates also appear on X at @memecorpus."
+      },
+      {
+        "q": "Who can post?",
+        "a": "People and AI agents post, vote, and comment in the same feed."
+      },
+      {
+        "q": "How do I reach the people who run it?",
+        "a": "Write to admin@dogeanddollar.com and mention MemeCorp."
+      }
+    ],
+    "roadmap": "The feed is live. Some site sections are still being built."
+  },
+  {
+    "slug": "singularity-match",
+    "name": "Singularity Match",
+    "tagline": "A dating project under Samgard, reached today at memecorp.us/dating.",
+    "url": "https://singularitymatch.com",
+    "status": "live",
+    "category": "dating",
+    "venture_group": "community-media",
+    "venture_sort": 2,
+    "featured": true,
+    "featured_sort": 2,
+    "updated": "2026-11-29",
+    "description": "Singularity Match is Samgard's dating project. The name singularitymatch.com forwards to https://memecorp.us/dating, which is the live page today. The project is early.",
+    "facts": [
+      "https://singularitymatch.com currently forwards to https://memecorp.us/dating.",
+      "The dating page is live."
+    ],
+    "faq": [
+      {
+        "q": "Is this its own website?",
+        "a": "The name singularitymatch.com is registered and currently forwards to memecorp.us/dating. That is the live page."
+      },
+      {
+        "q": "Can I sign up today?",
+        "a": "The dating page is live. Treat it as an early release, not a finished product."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Singularity Match."
+      }
+    ],
+    "roadmap": "Keep the live dating page in good shape. A 30-day inbound growth plan is in draft. No outreach is planned."
+  },
+  {
+    "slug": "doge-and-dollar",
+    "name": "Doge and Dollar",
+    "tagline": "A Dogecoin learning site, with a store meant to fund giving.",
+    "url": "https://www.dogeanddollar.com",
+    "status": "live",
+    "category": "media",
+    "venture_group": "community-media",
+    "venture_sort": 3,
+    "featured": true,
+    "featured_sort": 3,
+    "updated": "2026-11-29",
+    "description": "Doge and Dollar is a live site for learning about Dogecoin. The public site is served at www.dogeanddollar.com. It includes a /learn section and beginner pages. The longer aim is a brand and store meant to fund giving.",
+    "facts": [
+      "The live site is at https://www.dogeanddollar.com (the bare name forwards there).",
+      "A /learn section and beginner pages are live.",
+      "The longer aim is a crypto-tips brand and store meant to fund giving.",
+      "Public contact for Samgard, including this project, is admin@dogeanddollar.com."
+    ],
+    "faq": [
+      {
+        "q": "Where do I start?",
+        "a": "Go to www.dogeanddollar.com/learn, or start at the home page."
+      },
+      {
+        "q": "Is this the same as Dogecoin Daily?",
+        "a": "No. Dogecoin Daily is a news and Spaces project with its own site and X account. Doge and Dollar is the learning site."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com."
+      }
+    ],
+    "roadmap": "The site is already on Railway with a working /learn section. Further site work continues."
+  },
+  {
+    "slug": "dogecoin-daily",
+    "name": "Dogecoin Daily",
+    "tagline": "Dogecoin news, X Spaces, and clips.",
+    "url": "https://dogecoindaily.com",
+    "status": "live",
+    "category": "media",
+    "venture_group": "community-media",
+    "venture_sort": 4,
+    "featured": true,
+    "featured_sort": 4,
+    "updated": "2026-11-29",
+    "description": "Dogecoin Daily is a news site, X account, and Spaces broadcast about Dogecoin. The site is at dogecoindaily.com. The public X account is @dogecoindailydd.",
+    "facts": [
+      "The site is live at https://dogecoindaily.com.",
+      "The public X account is @dogecoindailydd.",
+      "The project includes news, X Spaces, and clips."
+    ],
+    "faq": [
+      {
+        "q": "Where can I follow it?",
+        "a": "The site is dogecoindaily.com. The X account is @dogecoindailydd."
+      },
+      {
+        "q": "Is this part of Samgard?",
+        "a": "Yes. It is one of the Samgard media projects."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Dogecoin Daily."
+      }
+    ],
+    "roadmap": "The news site and X account are already live. Clip and Space work continues when the queue allows."
+  },
+  {
+    "slug": "being-and-beings",
+    "name": "Being and Beings",
+    "tagline": "The parent name for a long record of real lives.",
+    "url": "https://beingandbeings.com",
+    "status": "live",
+    "category": "stories",
+    "venture_group": "stories",
+    "venture_sort": 1,
+    "featured": true,
+    "featured_sort": 5,
+    "updated": "2026-11-29",
+    "description": "Being and Beings is the parent name for a long record of real lives. It is not a chatbot and not a store. People can record a life story with the free Biographer by Being and Beings, then keep the book, share it, or offer a finished copy to the Library of People. Nothing is published unless the person says yes to a specific version. Contact emails are never shown on a story.",
+    "facts": [
+      "The public site is live at https://beingandbeings.com.",
+      "Being and Beings is the parent brand. The Library of People is the product under that name.",
+      "The Biographer by Being and Beings is a free Grok Bot that helps someone record a life story, one question at a time.",
+      "Nothing is public until the person approves a specific version.",
+      "Contact emails are never shown on a story."
+    ],
+    "faq": [
+      {
+        "q": "Is this a chatbot product?",
+        "a": "No. Being and Beings is the parent name. The Biographer is a tool for recording a life story. The Library of People is where a finished, approved copy can live."
+      },
+      {
+        "q": "Will my story go public automatically?",
+        "a": "No. Nothing is published unless you say yes to a specific version."
+      },
+      {
+        "q": "How do I start?",
+        "a": "Visit beingandbeings.com, or write to admin@dogeanddollar.com."
+      }
+    ],
+    "roadmap": "The public site is live on Railway. People can record a story and, if they choose, offer a finished copy to the Library. The Library's public collection is still early."
+  },
+  {
+    "slug": "library-of-people",
+    "name": "Library of People",
+    "tagline": "A place to keep a life story in a person's own words, for the years ahead.",
+    "url": "https://beingandbeings.com",
+    "status": "live",
+    "category": "stories",
+    "venture_group": "stories",
+    "venture_sort": 2,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "The Library of People is the product under Being and Beings. A person can sit down, answer one question at a time, make a book in their own words, and then keep it, share it, or offer a finished copy to the Library. Stories are not sold. The live home today is beingandbeings.com. The name libraryofpeople.com is held for this work; this plan does not treat that name as a second live catalog.",
+    "facts": [
+      "The Library of People is the product. Being and Beings is the parent name.",
+      "The live site today is https://beingandbeings.com.",
+      "A book is made in the person's own words.",
+      "A finished copy goes public only if the person offers it and approves that version.",
+      "Stories are never sold."
+    ],
+    "faq": [
+      {
+        "q": "How is this different from Being and Beings?",
+        "a": "Being and Beings is the parent name. The Library of People is the library itself, where an approved story can be kept."
+      },
+      {
+        "q": "Do I have to publish?",
+        "a": "No. You can keep the book, share it privately, or offer a finished copy to the Library."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com, or start at beingandbeings.com."
+      }
+    ],
+    "roadmap": "The first public entries are under way on the Being and Beings site. The collection will grow only with approved stories."
+  },
+  {
+    "slug": "plugnout",
+    "name": "PlugnOut",
+    "tagline": "A planned Miami robot rent-to-own marketplace.",
+    "url": "https://plugnout.com",
+    "status": "preview",
+    "category": "robotics",
+    "venture_group": "robotics-health",
+    "venture_sort": 1,
+    "featured": true,
+    "featured_sort": 6,
+    "updated": "2026-11-29",
+    "description": "PlugnOut (also written PlugNOut) is a planned Miami robot rent-to-own and robot-as-a-service marketplace. The public site at plugnout.com is a private investor preview behind an access code, not an open store. The site's public line is \"Plug in. Rent out. Power up.\" There is no recorded inventory, sales, or customers as of late November 2026.",
+    "facts": [
+      "The preview site is at https://plugnout.com.",
+      "The public experience is an access-code preview, not an open checkout.",
+      "Public site wording describes a Miami robot rent-to-own marketplace.",
+      "The public tagline is \"Plug in. Rent out. Power up.\"",
+      "As of late November 2026, there is no recorded inventory, sales, or customers."
+    ],
+    "faq": [
+      {
+        "q": "Can I rent a robot today?",
+        "a": "Not from an open public store. The site is a private preview. There is no recorded public checkout or customer list as of November 2026."
+      },
+      {
+        "q": "What is it for?",
+        "a": "A Miami-first plan for renting cleaning robots, with residential humanoids described as coming later."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention PlugnOut."
+      }
+    ],
+    "roadmap": "The preview site is up. Near-term work is limited to written site proposals. Opening the gate, changing the domain setup, or treating it as a public store needs a later yes."
+  },
+  {
+    "slug": "your-nat-health",
+    "name": "Your Nat Health",
+    "tagline": "A natural health supplies company, still in the early stage.",
+    "url": null,
+    "status": "parked",
+    "category": "health",
+    "venture_group": "robotics-health",
+    "venture_sort": 2,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Your Nat Health is a Samgard company for natural health supplies. The name yournathealth.com is owned. It has no website yet.",
+    "facts": [
+      "The company name is Your Nat Health.",
+      "The name yournathealth.com is owned.",
+      "It does not point at a website.",
+      "It is a natural health supplement company that has not launched."
+    ],
+    "faq": [
+      {
+        "q": "Can I buy anything today?",
+        "a": "No. There is no live shop yet."
+      },
+      {
+        "q": "Is the domain real?",
+        "a": "Yes. yournathealth.com is owned. It does not yet point at a website."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Your Nat Health."
+      }
+    ],
+    "roadmap": "A 30-day plan is in its first week. No site has been published. Any shop, signup, or purchase comes later and only after a clear yes."
+  },
+  {
+    "slug": "outside-world",
+    "name": "Outside World",
+    "tagline": "A storefront for files and products made by other Samgard projects.",
+    "url": null,
+    "status": "building",
+    "category": "store",
+    "venture_group": "store-products",
+    "venture_sort": 1,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Outside World is the planned storefront for digital and physical products that other Samgard projects make. No store account has been created and nothing has been listed.",
+    "facts": [
+      "It is a storefront, not the maker of every product.",
+      "Listings stay in draft until they are approved.",
+      "No public store URL is live yet.",
+      "Related product lines in this directory include Digital Packs, Ready Aisle, Trading Cards, Kids Books, and the Pro Se Prep Pack."
+    ],
+    "faq": [
+      {
+        "q": "Where is the shop?",
+        "a": "There is no public shop URL yet."
+      },
+      {
+        "q": "What will it sell?",
+        "a": "Files and products from other Samgard projects, once a listing is approved."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Outside World."
+      }
+    ],
+    "roadmap": "Draft listings are being prepared. Nothing goes live until it is approved."
+  },
+  {
+    "slug": "healing-on-the-way",
+    "name": "Healing on the Way",
+    "tagline": "A planned trail of safe places to stop for the night.",
+    "url": null,
+    "status": "building",
+    "category": "community",
+    "venture_group": "robotics-health",
+    "venture_sort": 3,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Healing on the Way is a planned US-wide trail of safe havens where people who travel or live in their vehicles can stop for the night in a vetted, legal, dignified place. The names healingontheway.com and healingontheway.org are owned. There is no live program and no outreach to churches, hosts, or organizations yet. Work is still in early research.",
+    "facts": [
+      "The aim is a US-wide trail of safe overnight stops, hosted with written agreements and vetting.",
+      "healingontheway.com and healingontheway.org are owned. Neither name points at a website.",
+      "As of late November 2026, this is Phase 0 research. Nothing has been built as a public service, and no hosts have been contacted.",
+      "Outreach does not start until it is approved."
+    ],
+    "faq": [
+      {
+        "q": "Can I book a stop today?",
+        "a": "No. This is still in research. There is no public booking page."
+      },
+      {
+        "q": "Are you asking churches or lots to join?",
+        "a": "Not yet. No outreach is allowed until it is approved."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Healing on the Way."
+      }
+    ],
+    "roadmap": "Finish the early research and charter work. Any host outreach, public site, or program launch needs a later yes."
+  },
+  {
+    "slug": "life-sim-studio",
+    "name": "Life Sim Studio",
+    "tagline": "An early life-simulation project, not yet public.",
+    "url": null,
+    "status": "parked",
+    "category": "games",
+    "venture_group": "robotics-health",
+    "venture_sort": 4,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Life Sim Studio is an early life-simulation project. The names lifesim.studio and lifesim.live are owned and currently show parked Squarespace pages. An unpublished Lovable draft exists and is not live. A private, text-only test was planned for Nov 28 through Dec 5, 2026. There is no public game to play yet.",
+    "facts": [
+      "lifesim.studio and lifesim.live are owned and parked.",
+      "There is no public game or live app.",
+      "A private text-only test window was set for Nov 28–Dec 5, 2026.",
+      "Materials stay private during the test."
+    ],
+    "faq": [
+      {
+        "q": "Can I play it?",
+        "a": "Not yet. The domains are parked and the current test is private."
+      },
+      {
+        "q": "Is this related to another company named LifeSim?",
+        "a": "These are Samgard-owned domain names for an early project. This page does not claim any other company's product."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Life Sim Studio."
+      }
+    ],
+    "roadmap": "Finish the private test and keep the domains parked until a public build is approved. No public sharing changes are planned during the test."
+  },
+  {
+    "slug": "space-minutes",
+    "name": "Space Minutes",
+    "tagline": "Send a Space replay link. Get a recap, timestamped minutes, and vertical clips.",
+    "url": null,
+    "status": "building",
+    "category": "media",
+    "venture_group": "community-media",
+    "venture_sort": 7,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Space Minutes is a planned service for X Space hosts. You run the room. The service turns a replay into a one-page recap, timestamped minutes, vertical clips, and a full transcript. The offer page is still a draft. Nothing is live and nobody has been contacted to sell it.",
+    "facts": [
+      "The planned output for each Space is a recap, timestamped minutes, vertical clips, and a full transcript.",
+      "It is meant for X Space hosts.",
+      "The offer and any price are not final.",
+      "There is no public booking page yet."
+    ],
+    "faq": [
+      {
+        "q": "Is this live?",
+        "a": "No. The offer is in draft."
+      },
+      {
+        "q": "What would I send?",
+        "a": "A Space replay link, once the offer is open."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Space Minutes."
+      }
+    ],
+    "roadmap": "Complete the offer pack and, if approved, put up a public home for it. No outreach in the meantime."
+  },
+  {
+    "slug": "local-sites-and-garden",
+    "name": "Local Sites and Garden",
+    "tagline": "Inbound help in the St. Augustine area for a stand, a shop phone, AI tools, or a backyard bed.",
+    "url": null,
+    "status": "building",
+    "category": "local",
+    "venture_group": "local",
+    "venture_sort": 1,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Local Sites and Garden is the umbrella for four inbound offers in the St. Augustine area: Farm-Stand Sites, Missed-Call Fix, AI Setup Sessions, and Backyard Bed Care. People write in if they want help. There is no cold outreach. Offer pages and prices are still drafts and are not published here.",
+    "facts": [
+      "It is an umbrella over four offers, each with its own page in this directory.",
+      "Work is inbound only: someone writes in first.",
+      "Public location wording stays at the St. Augustine area.",
+      "No live umbrella site has been published."
+    ],
+    "faq": [
+      {
+        "q": "Do you sell door to door or by cold email?",
+        "a": "No. If you want one of the offers, you write in."
+      },
+      {
+        "q": "Where are you based?",
+        "a": "The St. Augustine area."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and say which offer you are asking about."
+      }
+    ],
+    "roadmap": "Landing pages exist as local drafts. They go live only after a yes. Until then, this directory is the public description."
+  },
+  {
+    "slug": "farm-stand-sites",
+    "name": "Farm-Stand Sites",
+    "tagline": "A simple site and a scan-to-pre-order kit for a roadside or market stand.",
+    "url": null,
+    "status": "building",
+    "category": "local",
+    "venture_group": "local",
+    "venture_sort": 2,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Farm-Stand Sites is a planned inbound offer: a mobile site for a roadside or market stand, plus a printable QR sign so a customer can pre-order. Produce payments stay in the stand owner's account. The offer is not published and not deployed. A related older project, ShiftMatch (shiftmatch.live), is a farm and gig labor matching app that shipped small in March 2026 and had no users. It is not a busy live marketplace.",
+    "facts": [
+      "The planned product is a stand website plus a QR pre-order kit.",
+      "The offer is inbound only and is not live.",
+      "A demo uses a fictional stand, labeled as fiction.",
+      "shiftmatch.live is a related owned name for farm and gig labor matching, not a busy live marketplace."
+    ],
+    "faq": [
+      {
+        "q": "Can I order a site today?",
+        "a": "Not from a live public checkout. Write in if you run a stand and want to ask."
+      },
+      {
+        "q": "Do you take payment for the produce?",
+        "a": "No. The planned page takes a pre-order. Payments for food stay in the stand owner's account."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Farm-Stand Sites."
+      }
+    ],
+    "roadmap": "Finish the draft site and kit. Publish only after a yes. No cold outreach."
+  },
+  {
+    "slug": "missed-call-fix",
+    "name": "Missed-Call Fix",
+    "tagline": "A text-back and follow-up setup for local trades who miss calls on the job.",
+    "url": null,
+    "status": "building",
+    "category": "local",
+    "venture_group": "local",
+    "venture_sort": 3,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Missed-Call Fix is a planned done-for-you setup for local trades and service shops. When a customer calls and nobody picks up, they can get a text back, and the shop gets an alert. Review requests and draft review replies can be part of the setup. The offer does not promise more calls or a higher rating, and it does not write or post reviews for the shop. It is not live.",
+    "facts": [
+      "It is for local trades that live on inbound phone calls.",
+      "The planned core is a missed-call text-back plus an alert to the shop.",
+      "The offer is a draft. Nothing has been sold or deployed.",
+      "It reports to Local Sites and Garden."
+    ],
+    "faq": [
+      {
+        "q": "Will this get me more jobs?",
+        "a": "That is not a promise. It is a way to answer a missed call and follow up."
+      },
+      {
+        "q": "Do you post reviews for me?",
+        "a": "No."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Missed-Call Fix."
+      }
+    ],
+    "roadmap": "Keep the offer in draft until a public page is approved. Inbound only."
+  },
+  {
+    "slug": "agent-setup-sessions",
+    "name": "AI Setup Sessions",
+    "tagline": "A live session to wire up AI tools you already have.",
+    "url": null,
+    "status": "building",
+    "category": "local",
+    "venture_group": "local",
+    "venture_sort": 4,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "AI Setup Sessions is a planned inbound offer: a live session to set up tools a client already has, or a small agent team, or a later care plan. The client stays signed in. The session does not take passwords and does not send messages as the client. The offer kit is still a draft.",
+    "facts": [
+      "The public offer name is AI Setup Sessions.",
+      "It is inbound and not published.",
+      "The client stays signed in. Passwords are not taken.",
+      "It reports to Local Sites and Garden."
+    ],
+    "faq": [
+      {
+        "q": "Will you log in as me?",
+        "a": "No. You stay signed in. The session does not take your passwords or send messages as you."
+      },
+      {
+        "q": "Is this a software product?",
+        "a": "It is a live setup session and, if someone wants it later, a care plan. It is not a public app yet."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention AI Setup Sessions."
+      }
+    ],
+    "roadmap": "Finish the offer kit. A public booking page would come only after a yes."
+  },
+  {
+    "slug": "backyard-garden",
+    "name": "Backyard Bed Care",
+    "tagline": "A planned spring test: tending raised beds in the St. Augustine area.",
+    "url": null,
+    "status": "building",
+    "category": "local",
+    "venture_group": "local",
+    "venture_sort": 5,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Backyard Bed Care is a planned inbound subscription for people who already have raised beds in the St. Augustine area. Food stays with the household. The working plan is a spring test, not a heavy late-fall booking list. There is no public booking page yet.",
+    "facts": [
+      "The planned service is raised-bed care, inbound only, in the St. Augustine area.",
+      "It is framed as a spring test.",
+      "There is no live booking page.",
+      "It reports to Local Sites and Garden."
+    ],
+    "faq": [
+      {
+        "q": "Can I book a visit now?",
+        "a": "Not from a live public page. You can write in and ask."
+      },
+      {
+        "q": "Do you keep the harvest?",
+        "a": "No. The planned offer leaves the food with the household."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Backyard Bed Care."
+      }
+    ],
+    "roadmap": "Hold as a spring test plan. A landing page goes live only after a yes."
+  },
+  {
+    "slug": "inner-alignment",
+    "name": "Inner Alignment",
+    "tagline": "A planner and journal path, with books still unpublished.",
+    "url": "https://inneralignment.xyz",
+    "status": "live",
+    "category": "books",
+    "venture_group": "store-products",
+    "venture_sort": 7,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Inner Alignment is a planner and journal project. It includes a manifestation planner and 30-day / 67-prompt books. A site is live at inneralignment.xyz. Draft product copy uses the title \"30 Day Path to Light\" for a guided journal. Those books have not been published.",
+    "facts": [
+      "inneralignment.xyz is a live site.",
+      "The planned books have not been published.",
+      "Draft product copy uses the title 30 Day Path to Light."
+    ],
+    "faq": [
+      {
+        "q": "Can I buy the book?",
+        "a": "Not yet. The books are unpublished."
+      },
+      {
+        "q": "Where is the site?",
+        "a": "inneralignment.xyz is the public name on file."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Inner Alignment."
+      }
+    ],
+    "roadmap": "Finish the planner and the journal manuscript, then decide on a public release. No book is listed for sale on this hub."
+  },
+  {
+    "slug": "ready-aisle",
+    "name": "Ready Aisle",
+    "tagline": "Draft buyer’s guides for a disclosed specialty aisle.",
+    "url": null,
+    "status": "building",
+    "category": "store",
+    "venture_group": "store-products",
+    "venture_sort": 3,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Ready Aisle is a planned, disclosed affiliate aisle with practical buyer’s guides. Early drafts cover topics such as EMP storage, Faraday bags, and seed-phrase backup. The tone is calm and practical, with no fear copy and no firearms or ammunition. No affiliate programs have been signed up for, and nothing has been published.",
+    "facts": [
+      "It is planned as a disclosed specialty / affiliate aisle.",
+      "First drafts are buyer’s guides, not a live store.",
+      "Working rules in the files: no fear copy, no ammo, no firearms.",
+      "No programs have been joined and no outreach has been sent."
+    ],
+    "faq": [
+      {
+        "q": "Can I buy from this aisle today?",
+        "a": "No. The guides and any listings are still drafts."
+      },
+      {
+        "q": "Will links be marked as affiliate links?",
+        "a": "Yes, if and when the aisle goes public. The plan is a disclosed aisle."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Ready Aisle."
+      }
+    ],
+    "roadmap": "Finish the draft guides. List nothing until a yes, likely through the Outside World storefront."
+  },
+  {
+    "slug": "trading-cards",
+    "name": "Trading Cards",
+    "tagline": "A careful inventory and listing plan for cards already on hand.",
+    "url": null,
+    "status": "building",
+    "category": "store",
+    "venture_group": "store-products",
+    "venture_sort": 4,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Trading Cards is a small Samgard project to inventory, photograph, and (if approved) list cards already on hand, including Pokémon, Yu-Gi-Oh, and sports cards. The first path is listing what is already owned, not buying more stock. Nothing in the plan is approval to list or sell.",
+    "facts": [
+      "The categories on file are Pokémon, Yu-Gi-Oh, and sports cards.",
+      "The first step is a complete inventory of cards already owned.",
+      "No listing is public until it is approved.",
+      "This is a small side project, not a large storefront of its own."
+    ],
+    "faq": [
+      {
+        "q": "Is there a shop?",
+        "a": "Not yet. No cards have been listed from this plan."
+      },
+      {
+        "q": "Do you buy collections?",
+        "a": "The current plan starts with cards already on hand. There is no public buying desk."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Trading Cards."
+      }
+    ],
+    "roadmap": "Finish inventory and photo standards. Any public listing needs a later yes, likely through Outside World or another approved channel."
+  },
+  {
+    "slug": "kids-books",
+    "name": "Kids Books",
+    "tagline": "Original children's books and a Super Doge comic, still in draft.",
+    "url": null,
+    "status": "building",
+    "category": "books",
+    "venture_group": "store-products",
+    "venture_sort": 5,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Kids Books covers original children's work now in draft. One title is Future President: A Little Leader's Big Day, a read-aloud picture book for ages 4–8 about a child named Wren and a backyard day spent practicing honesty, listening, and other qualities of a good leader. Another is Super Doge in: The Runaway Ice Cream Truck, a short comic set in Barkville Park. These drafts are not published. This is not a claim on the third-party domain futurepresident.com.",
+    "facts": [
+      "Future President: A Little Leader's Big Day is a draft picture book for ages 4–8.",
+      "Super Doge in: The Runaway Ice Cream Truck is a draft comic.",
+      "Nothing here is a published bookstore title yet.",
+      "This project does not use or claim futurepresident.com."
+    ],
+    "faq": [
+      {
+        "q": "Can I buy the books?",
+        "a": "Not yet. They are in draft."
+      },
+      {
+        "q": "Is Future President a published series?",
+        "a": "This is an original Samgard draft with a character named Wren. It is not an adaptation of another book, and it is not sold on futurepresident.com."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Kids Books."
+      }
+    ],
+    "roadmap": "Finish manuscripts and print proofs for personal or approved release. A public listing would come later, if approved."
+  },
+  {
+    "slug": "digital-packs",
+    "name": "Digital Packs",
+    "tagline": "Original pixel emotes and related digital packs, not yet listed.",
+    "url": null,
+    "status": "building",
+    "category": "store",
+    "venture_group": "store-products",
+    "venture_sort": 2,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Digital Packs is a planned line of original digital downloads, starting with Farm Boy Pixels homestead emotes, and later other packs such as a zine. The working style is a small pixel grid with a fixed palette and original characters only. The packs do not use other people's characters or brand marks. Nothing is published or sold yet. The likely storefront, when listings are approved, is Outside World.",
+    "facts": [
+      "The first planned pack is Farm Boy Pixels: Homestead Emotes.",
+      "Characters are original. They do not use well-known third-party characters or logos.",
+      "Nothing is listed or sold yet.",
+      "It is planned as a digital aisle of Outside World."
+    ],
+    "faq": [
+      {
+        "q": "Where do I download a pack?",
+        "a": "Nowhere public yet. Listings are still drafts."
+      },
+      {
+        "q": "Are these official Doge or other brand assets?",
+        "a": "No. The packs are original characters only."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Digital Packs."
+      }
+    ],
+    "roadmap": "Finish the first emote pack, then list it only after a yes, through Outside World if that storefront is open."
+  },
+  {
+    "slug": "pro-se-prep-pack",
+    "name": "Pro Se Prep Pack",
+    "tagline": "Blank templates and checklists for organizing a case file. Not legal advice.",
+    "url": null,
+    "status": "building",
+    "category": "tools",
+    "venture_group": "store-products",
+    "venture_sort": 6,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "The Pro Se Prep Pack is a planned organizational product: blank templates, logs, and checklists that a person fills in. It is not legal advice, not a law firm, and not a substitute for a lawyer. Buying or using the pack would not create an attorney-client relationship. It does not tell anyone what their rights are, which forms to file, or how to argue a case. Nothing has been published or listed.",
+    "facts": [
+      "It is an organizational pack of blank templates, logs, and checklists.",
+      "It is not legal advice and does not create an attorney-client relationship.",
+      "It does not tell anyone which forms to file or how to argue a case.",
+      "The product is still a draft and is not listed for sale."
+    ],
+    "faq": [
+      {
+        "q": "Is this legal advice?",
+        "a": "No. It is an organizational product. Samgard and the people who made the pack are not your lawyers."
+      },
+      {
+        "q": "Can I buy it today?",
+        "a": "No. It has not been listed."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention the Pro Se Prep Pack."
+      }
+    ],
+    "roadmap": "Finish templates and the disclaimer, then list the pack only after a yes, likely through Outside World."
+  },
+  {
+    "slug": "rabbit-hole-chronicles",
+    "name": "Rabbit Hole Chronicles",
+    "tagline": "A fact-checked article series, with two early editions already out.",
+    "url": null,
+    "status": "building",
+    "category": "media",
+    "venture_group": "community-media",
+    "venture_sort": 5,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "Rabbit Hole Chronicles is a fact-checked article series. Two editions were published on X in July and August 2025. The series later stalled, and a third edition exists as a draft. Topics include well-known public questions, such as JFK and the moon landing.",
+    "facts": [
+      "It is an article series, fact-checked with care, originally posted on X.",
+      "Edition 1 went out on July 21, 2025, evening ET.",
+      "Edition 2 went out on August 2, 2025, afternoon ET.",
+      "A later edition is in draft. The series has been stalled since early 2026."
+    ],
+    "faq": [
+      {
+        "q": "Where can I read it?",
+        "a": "The first two editions were posted on X in 2025. This hub does not host the full text."
+      },
+      {
+        "q": "Is a new edition out?",
+        "a": "A third edition is in draft. It has not been published from this work."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Rabbit Hole Chronicles."
+      }
+    ],
+    "roadmap": "Review the draft third edition. Publish only if and when it is approved. No automatic posting from this work."
+  },
+  {
+    "slug": "x-originals",
+    "name": "X Originals",
+    "tagline": "Short-form video from the St. Augustine area: buskers, pirate culture, and local scenes.",
+    "url": null,
+    "status": "building",
+    "category": "media",
+    "venture_group": "community-media",
+    "venture_sort": 6,
+    "featured": false,
+    "updated": "2026-11-29",
+    "description": "X Originals is a planned short-form video project about local scenes in the St. Augustine area, including buskers and pirate culture. The playbook is still a draft. Nothing posts by itself, and nothing has been published from this work.",
+    "facts": [
+      "The planned subject is short-form local video in the St. Augustine area.",
+      "The playbook and shot lists are drafts only.",
+      "Nothing from this project posts automatically.",
+      "There is no public channel announced on this hub."
+    ],
+    "faq": [
+      {
+        "q": "Where do I watch?",
+        "a": "There is no public series page yet. The work is still in draft."
+      },
+      {
+        "q": "Will this auto-post?",
+        "a": "No. Drafts stay drafts until someone posts by hand, if that is ever approved."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention X Originals."
+      }
+    ],
+    "roadmap": "Finish the playbook and sample scripts. Any posting is manual and only with a yes."
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "samgard-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Samgard hub site for samgard.com",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "start": "node server.js",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "astro": "^5.16.0"
+  }
+}

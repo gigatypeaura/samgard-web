@@ -1,0 +1,32 @@
+---
+import Base from "../layouts/Base.astro";
+
+const description =
+  "Samgard is the umbrella company for a group of sites and projects. Each one keeps its own name.";
+---
+
+<Base title="What Samgard is" description={description} path="/about">
+  <h1>What Samgard is</h1>
+  <p>
+    Samgard is the umbrella company for a group of sites and projects. Each one keeps its own name. This site exists so
+    you can see what those projects are, which ones are live, and how to write in.
+  </p>
+  <p>
+    The word is built from Old Norse saman (together) and garðr (a yard or homestead). Together-yard is a fair
+    plain-English reading.
+  </p>
+  <h2>What you will find here</h2>
+  <ul>
+    <li>Live projects, with a link to the real site when there is one</li>
+    <li>Projects still being built or parked, marked honestly</li>
+    <li>A short note on how we work</li>
+    <li>One email address</li>
+  </ul>
+  <h2>What you will not find here</h2>
+  <ul>
+    <li>A pitch for every unfinished idea</li>
+    <li>Personal or family pages</li>
+    <li>Phone numbers or a street address</li>
+  </ul>
+  <p>Samgard does not do cold outreach from this site. If you want to talk, you write first.</p>
+</Base>

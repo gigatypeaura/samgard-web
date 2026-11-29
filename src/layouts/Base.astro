@@ -1,0 +1,60 @@
+---
+import "../styles/global.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { jsonLd, organizationNode, webPageNode, websiteNode } from "../lib/jsonld";
+import { canonical } from "../lib/site";
+
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  width?: "narrow" | "wide";
+  robots?: string;
+  jsonLdExtra?: unknown[];
+}
+
+const { title, description, path, width = "narrow", robots = "index, follow", jsonLdExtra = [] } = Astro.props;
+const fullTitle = title === "Samgard" ? "Samgard" : `${title} · Samgard`;
+const url = canonical(path);
+const structured = jsonLd([
+  websiteNode(),
+  organizationNode(),
+  webPageNode(fullTitle, description, path),
+  ...jsonLdExtra,
+]);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+    <meta name="robots" content={robots} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Samgard" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#f3eee4" />
+    <script type="application/ld+json" set:html={structured} />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <Header path={path} />
+    <main id="content" tabindex="-1">
+      <div class:list={["wrap", width === "narrow" && "wrap-narrow"]}>
+        <slot />
+      </div>
+    </main>
+    <Footer />
+  </body>
+</html>

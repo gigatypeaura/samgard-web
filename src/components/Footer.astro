@@ -1,0 +1,24 @@
+---
+import { NAV, SITE, mailto } from "../lib/site";
+---
+
+<footer class="site-footer">
+  <div class="foot-inner">
+    <p class="foot-brand">Samgard</p>
+    <p>The name comes from Old Norse saman, together, and garðr, a yard or homestead.</p>
+    <p>
+      Write to <a href={mailto()}>{SITE.email}</a>. That is the only public inbox on this site.
+    </p>
+    <nav class="foot-nav" aria-label="Footer">
+      <ul>
+        {
+          NAV.map((item) => (
+            <li>
+              <a href={item.href}>{item.label}</a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</footer>

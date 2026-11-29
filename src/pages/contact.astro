@@ -1,0 +1,17 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE, mailto } from "../lib/site";
+
+const description = `The public address is ${SITE.email}. That mailbox is the only contact method listed here.`;
+---
+
+<Base title="Contact" description={description} path="/contact">
+  <h1>Contact</h1>
+  <p>
+    The public address is <a href={mailto()}>{SITE.email}</a>.
+  </p>
+  <p>
+    Please say which project you are writing about, if you can. That mailbox is the only contact method listed here.
+    This site does not publish a phone number or a street address, and it does not open a second inbox.
+  </p>
+</Base>

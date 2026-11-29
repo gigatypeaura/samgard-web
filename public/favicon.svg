@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Samgard">
+  <rect width="32" height="32" rx="6" fill="#2f5d45"/>
+  <path d="M6 25V14.5h20V25" fill="none" stroke="#f3eee4" stroke-width="1.8"/>
+  <path d="M6 14.5 16 6.5l10 8" fill="none" stroke="#f3eee4" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M14 25v-6h4v6" fill="none" stroke="#f3eee4" stroke-width="1.8"/>
+</svg>

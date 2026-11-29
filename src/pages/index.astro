@@ -1,0 +1,58 @@
+---
+import Base from "../layouts/Base.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import { featuredProjects } from "../lib/projects";
+import { SITE, mailto } from "../lib/site";
+
+const featured = featuredProjects();
+const description =
+  "Samgard is the company behind a set of sites and projects, each with its own name. This page is the front door.";
+---
+
+<Base title="Samgard" description={description} path="/" width="wide">
+  <div class="wrap-narrow">
+    <p class="kicker">Together-yard</p>
+    <h1>Samgard</h1>
+    <p class="lede">Samgard is the company behind a set of sites and projects, each with its own name.</p>
+    <p>
+      This page is the front door. It explains the name, points you to the work that is already live, and lists what is
+      still being built.
+    </p>
+    <p class="hero-links">
+      <a href="/projects">See the projects</a>
+      <span aria-hidden="true">·</span>
+      <a href="/contact">Get in touch</a>
+    </p>
+
+    <h2>What Samgard is</h2>
+    <p>
+      Samgard is an umbrella company. It stands behind community sites, a dating project, Dogecoin news and learning,
+      life-story work, and a set of smaller ventures still taking shape.
+    </p>
+    <p>
+      The name comes from Old Norse saman, together, and garðr, a yard or homestead. Together-yard.
+    </p>
+  </div>
+
+  <h2>Featured projects</h2>
+  <p>
+    Live means you can open the site today. Preview means the site is up and is not an open public service. The full
+    set lives on the <a href="/projects">projects page</a>.
+  </p>
+  <div class="cards">
+    {featured.map((project) => <ProjectCard project={project} />)}
+  </div>
+
+  <div class="wrap-narrow">
+    <h2>Also under way</h2>
+    <p>
+      Kids books, local inbound help in the St. Augustine area, a storefront for files other projects make, and several
+      drafts that are not public yet. See the <a href="/projects">full list</a>.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Write to <a href={mailto()}>{SITE.email}</a>. That is the only public inbox on this site.
+    </p>
+  </div>
+</Base>
