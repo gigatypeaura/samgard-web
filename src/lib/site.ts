@@ -8,10 +8,18 @@ export const SITE = {
     "Samgard is an umbrella company for a group of sites and projects, each with its own name.",
 } as const;
 
+/**
+ * Official Samgard X account.
+ * The handle is pending transfer to @samgard (X review, up to 7 days).
+ * Swap this line to https://x.com/samgard when that transfer finishes.
+ */
+export const SAMGARD_X = "https://x.com/SamgardHQ" as const;
+
 /** The only social profiles allowed on this site. */
 export const ALLOWED_SOCIAL = [
   "https://x.com/memecorpus",
   "https://x.com/dogecoindailydd",
+  SAMGARD_X,
 ] as const;
 
 export const PROJECT_SOCIAL: Record<string, readonly string[]> = {

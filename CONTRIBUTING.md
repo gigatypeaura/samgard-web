@@ -70,7 +70,7 @@ Do not put any of these in those fields:
 - A legal name, phone number, street address, family or child detail, employer, court matter, a person's health, or private money
 - Price, prize, payout, or treasury wording on MemeCorp or Dogecoin Daily
 - Writer notes such as "this page does not discuss prices" or "do not mention prizes". Leave the topic out.
-- Any social account besides the two already on the site: X [@memecorpus](https://x.com/memecorpus) and X [@dogecoindailydd](https://x.com/dogecoindailydd)
+- Any social account besides the ones already on the site: X [@memecorpus](https://x.com/memecorpus), X [@dogecoindailydd](https://x.com/dogecoindailydd), and the official Samgard account X [@SamgardHQ](https://x.com/SamgardHQ). That handle is pending transfer to [@samgard](https://x.com/samgard).
 
 The build drops those writer notes if they are pasted back into a public field. Prefer not to write them.
 

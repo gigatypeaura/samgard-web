@@ -1,5 +1,5 @@
 import { joinNames, projects } from "./projects";
-import { SITE, canonical } from "./site";
+import { SAMGARD_X, SITE, canonical } from "./site";
 
 export function llmsTxt(): string {
   const lines = projects.map((project) => {
@@ -17,6 +17,8 @@ Live sites include MemeCorp (https://memecorp.us), Singularity Match (https://si
 Other ventures are being built or are parked, including Your Nat Health, Healing on the Way, Life Sim Studio, Outside World, local inbound offers in the St. Augustine area, and several product drafts.
 
 Public contact is ${SITE.email} (mailto only). There is no phone or street address on this site. Samgard does not do cold outreach.
+
+The official X account is ${SAMGARD_X}.
 
 For a longer summary, see ${canonical("/llms-full.txt")}.
 The human site map starts at ${SITE.url}/ and ${canonical("/projects")}.
@@ -66,6 +68,7 @@ ${blocks.join("\n\n")}
 - PlugnOut's public site is a private preview, not an open rental store.
 - Local offers are inbound only and are not live booking pages.
 - Public contact is ${SITE.email} only.
+- The official X account is ${SAMGARD_X}.
 
 Projects named in this file: ${names}.
 `;

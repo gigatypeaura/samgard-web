@@ -14,6 +14,16 @@ function fail(message) {
   failures.push(message);
 }
 
+const ALLOWED_X_HANDLES = new Set(["memecorpus", "dogecoindailydd", "samgardhq", "samgard"]);
+
+function xHandle(url) {
+  try {
+    return new URL(url).pathname.split("/").filter(Boolean)[0]?.toLowerCase() ?? "";
+  } catch {
+    return "";
+  }
+}
+
 async function walk(dir) {
   const entries = await readdir(dir, { withFileTypes: true });
   const files = [];
@@ -135,11 +145,8 @@ function scanText(rel, text) {
       continue;
     }
     if (!allowedHosts.has(host)) fail(`${rel}: unexpected host ${host} in ${cleaned}`);
-    if (host === "x.com") {
-      const handle = new URL(cleaned).pathname.split("/").filter(Boolean)[0];
-      if (handle !== "memecorpus" && handle !== "dogecoindailydd") {
-        fail(`${rel}: unexpected X account ${cleaned}`);
-      }
+    if (host === "x.com" && !ALLOWED_X_HANDLES.has(xHandle(cleaned))) {
+      fail(`${rel}: unexpected X account ${cleaned}`);
     }
   }
   if (/<(?:form|iframe)\b/i.test(text)) fail(`${rel}: form or iframe`);
@@ -311,16 +318,22 @@ try {
         }
         if (node["@type"] === "Organization" && node["@id"]?.endsWith("#organization")) {
           const sameAs = node.sameAs ?? [];
+          const handles = new Set();
           for (const link of sameAs) {
             const host = new URL(link).host;
             if (host === "x.com") {
-              const handle = new URL(link).pathname.split("/").filter(Boolean)[0];
-              if (handle !== "memecorpus" && handle !== "dogecoindailydd") fail(`${path} sameAs social ${link}`);
+              const handle = xHandle(link);
+              handles.add(handle);
+              if (!ALLOWED_X_HANDLES.has(handle)) fail(`${path} sameAs social ${link}`);
             } else if (!allowedHosts.has(host)) {
               fail(`${path} sameAs host ${link}`);
             }
           }
-          if (!sameAs.includes("https://x.com/memecorpus") || !sameAs.includes("https://x.com/dogecoindailydd")) {
+          if (
+            !handles.has("memecorpus") ||
+            !handles.has("dogecoindailydd") ||
+            !(handles.has("samgardhq") || handles.has("samgard"))
+          ) {
             fail(`${path} sameAs missing an allowed X account`);
           }
           if (!Array.isArray(node.subOrganization) || node.subOrganization.length === 0) {
