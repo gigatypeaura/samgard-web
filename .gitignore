@@ -5,3 +5,4 @@ dist/
 *.log
 DOMAIN-STATUS.md
 BUILD-NOTES.md
+data/projects.internal.json

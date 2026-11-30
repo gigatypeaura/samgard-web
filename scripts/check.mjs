@@ -36,7 +36,12 @@ async function walk(dir) {
 }
 
 const projects = JSON.parse(await readFile(join(root, "data/projects.json"), "utf8"));
-const internal = JSON.parse(await readFile(join(root, "data/projects.internal.json"), "utf8"));
+let internal = {};
+try {
+  internal = JSON.parse(await readFile(join(root, "data/projects.internal.json"), "utf8"));
+} catch (error) {
+  if (error.code !== "ENOENT") throw error;
+}
 const ownerHeads = Object.values(internal).filter((value) => typeof value === "string");
 
 const allowedHosts = new Set([

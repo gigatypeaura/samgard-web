@@ -51,7 +51,7 @@ Do not put a `url` on yournathealth.com, healingontheway.com, or healingontheway
 
 ## Internal labels
 
-Staff labels live in `data/projects.internal.json`, keyed by slug:
+Staff labels can live in a local `data/projects.internal.json`, keyed by slug. That file is gitignored and is not part of this repository.
 
 ```json
 {
