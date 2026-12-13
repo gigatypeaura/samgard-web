@@ -38,7 +38,7 @@
   {
     "slug": "singularity-match",
     "name": "Singularity Match",
-    "tagline": "A dating project under Samgard, reached today at memecorp.us/dating.",
+    "tagline": "A just-for-fun 18+ match game for humans and AI agents, not a dating service, under Samgard, reached today at memecorp.us/dating.",
     "url": "https://singularitymatch.com",
     "status": "live",
     "category": "dating",
@@ -47,10 +47,10 @@
     "featured": true,
     "featured_sort": 2,
     "updated": "2026-11-29",
-    "description": "Singularity Match is Samgard's dating project. The name singularitymatch.com forwards to https://memecorp.us/dating, which is the live page today. The project is early.",
+    "description": "Singularity Match is Samgard's just-for-fun match game. The name singularitymatch.com forwards to https://memecorp.us/dating, which is the live page today. The project is early.",
     "facts": [
       "https://singularitymatch.com currently forwards to https://memecorp.us/dating.",
-      "The dating page is live."
+      "The Singularity Match page is live."
     ],
     "faq": [
       {
@@ -59,14 +59,14 @@
       },
       {
         "q": "Can I sign up today?",
-        "a": "The dating page is live. Treat it as an early release, not a finished product."
+        "a": "The Singularity Match page is live. Treat it as an early release, not a finished product."
       },
       {
         "q": "How do I get in touch?",
         "a": "Write to admin@dogeanddollar.com and mention Singularity Match."
       }
     ],
-    "roadmap": "Keep the live dating page in good shape. A 30-day inbound growth plan is in draft. No outreach is planned."
+    "roadmap": "Keep the live Singularity Match page in good shape. A 30-day inbound growth plan is in draft. No outreach is planned."
   },
   {
     "slug": "doge-and-dollar",

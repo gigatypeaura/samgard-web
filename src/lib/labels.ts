@@ -11,7 +11,7 @@ export type Status = (typeof STATUS_ORDER)[number];
 
 const CATEGORY_LABEL: Record<string, string> = {
   community: "Community",
-  dating: "Dating",
+  dating: "Match game",
   media: "Media",
   stories: "Stories",
   robotics: "Robotics",
