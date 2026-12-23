@@ -1,11 +1,24 @@
 ---
 import Base from "../layouts/Base.astro";
+import Crumbs from "../components/Crumbs.astro";
+import { breadcrumbList } from "../lib/jsonld";
 import { SAMGARD_X, SITE, mailto } from "../lib/site";
 
 const description = `The public address is ${SITE.email}. That mailbox is the only contact method listed here.`;
 ---
 
-<Base title="Contact" description={description} path="/contact">
+<Base
+  title="Contact"
+  description={description}
+  path="/contact"
+  jsonLdExtra={[
+    breadcrumbList([
+      { name: "Home", path: "/" },
+      { name: "Contact", path: "/contact" },
+    ]),
+  ]}
+>
+  <Crumbs items={[{ href: "/", label: "Home" }, { label: "Contact" }]} />
   <h1>Contact</h1>
   <p>
     The public address is <a href={mailto()}>{SITE.email}</a>.
@@ -15,6 +28,7 @@ const description = `The public address is ${SITE.email}. That mailbox is the on
     This site does not publish a phone number or a street address, and it does not open a second inbox.
   </p>
   <p>
-    <a href={SAMGARD_X} rel="noopener noreferrer">X</a>
+    Official Samgard account on
+    <a href={SAMGARD_X} rel="noopener noreferrer">X</a>.
   </p>
 </Base>

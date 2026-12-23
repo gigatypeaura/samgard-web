@@ -1,30 +1,36 @@
 ---
 import Base from "../layouts/Base.astro";
 import ProjectCard from "../components/ProjectCard.astro";
-import { featuredProjects } from "../lib/projects";
-import { SITE, mailto } from "../lib/site";
+import { featuredProjects, liveProjects, previewProjects } from "../lib/projects";
+import { SITE, mailto, siteLabel } from "../lib/site";
 
 const featured = featuredProjects();
+const live = liveProjects();
+const preview = previewProjects();
 const description =
   "Samgard is the company behind a set of sites and projects, each with its own name. This page is the front door.";
 ---
 
 <Base title="Samgard" description={description} path="/" width="wide">
   <div class="hero">
-  <div class="wrap-narrow">
-    <p class="kicker">Together-yard</p>
-    <h1>Samgard</h1>
-    <p class="lede">Samgard is the company behind a set of sites and projects, each with its own name.</p>
-    <p>
-      This page is the front door. It explains the name, points you to the work that is already live, and lists what is
-      still being built.
-    </p>
-    <p class="hero-links">
-      <a href="/projects">See the projects</a>
-      <span aria-hidden="true">·</span>
-      <a href="/contact">Get in touch</a>
-    </p>
-  </div>
+    <div class="hero-inner">
+      <p class="kicker">Together-yard</p>
+      <h1>Samgard</h1>
+      <p class="lede">Samgard is the company behind a set of sites and projects, each with its own name.</p>
+      <p>
+        The public aim is a yard of projects that stay useful to people: a place to share, a place to learn, and a place
+        to keep a life story in someone's own words.
+      </p>
+      <p>
+        This page is the front door. It explains the name, points you to the work that is already live, and lists what is
+        still being built.
+      </p>
+      <p class="hero-links">
+        <a href="/projects">See the projects</a>
+        <a href="/ventures">See the ventures</a>
+        <a href="/contact">Get in touch</a>
+      </p>
+    </div>
   </div>
 
   <div class="wrap-narrow">
@@ -36,7 +42,60 @@ const description =
     <p>
       The name comes from Old Norse saman, together, and garðr, a yard or homestead. Together-yard.
     </p>
+
+    <h2>What the work is for</h2>
+    <p>
+      The public aim is a yard of projects that stay useful to people. Some are places to share. Some are places to learn.
+      Being and Beings is a place to keep a life story in a person's own words. A finished copy goes public only if that
+      person says yes to a specific version.
+    </p>
+    <p>
+      Each project keeps its own name. This hub tells you which ones you can open today, which ones are still a preview,
+      and which names are held while the work is unfinished. We would rather leave a gap than invent a launch.
+    </p>
+    <p>
+      Read <a href="/about">what Samgard is</a>, <a href="/how-we-work">how we work</a>, or the
+      <a href="/ventures">ventures directory</a>.
+    </p>
   </div>
+
+  <h2>Open today</h2>
+  <p>
+    Live means you can open the site today. These are the live Samgard sites, plus the PlugnOut preview.
+  </p>
+  <ul class="live-list">
+    {
+      live.map((project) => (
+        <li>
+          <a href={`/projects/${project.slug}`}>{project.name}</a>
+          {project.url && (
+            <>
+              <span aria-hidden="true"> · </span>
+              <a href={project.url} rel="noopener noreferrer">
+                {siteLabel(project.url)}
+              </a>
+            </>
+          )}
+        </li>
+      ))
+    }
+    {
+      preview.map((project) => (
+        <li>
+          <a href={`/projects/${project.slug}`}>{project.name}</a>
+          <span class="muted"> · Preview</span>
+          {project.url && (
+            <>
+              <span aria-hidden="true"> · </span>
+              <a href={project.url} rel="noopener noreferrer">
+                {siteLabel(project.url)}
+              </a>
+            </>
+          )}
+        </li>
+      ))
+    }
+  </ul>
 
   <h2>Featured projects</h2>
   <p>
@@ -51,7 +110,8 @@ const description =
     <h2>Also under way</h2>
     <p>
       Kids books, local inbound help in the St. Augustine area, a storefront for files other projects make, and several
-      drafts that are not public yet. See the <a href="/projects">full list</a>.
+      drafts that are not public yet. See the <a href="/projects">full list</a> or the
+      <a href="/ventures">ventures grouped by the work</a>.
     </p>
 
     <h2>Contact</h2>

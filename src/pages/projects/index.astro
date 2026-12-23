@@ -1,7 +1,9 @@
 ---
 import Base from "../../layouts/Base.astro";
+import Crumbs from "../../components/Crumbs.astro";
 import ProjectCard from "../../components/ProjectCard.astro";
-import { categoryLabel, statusLabel } from "../../lib/labels";
+import { breadcrumbList } from "../../lib/jsonld";
+import { statusLabel } from "../../lib/labels";
 import { groupedByStatus } from "../../lib/projects";
 
 const groups = groupedByStatus();
@@ -9,23 +11,44 @@ const description =
   "These are the public Samgard projects. Live means there is a site or page you can open today. Preview means a site is up and is not an open public service. Building means the work is real but not offered to the public yet. Parked means the name is held and the public site is not up.";
 ---
 
-<Base title="Projects" description={description} path="/projects" width="wide">
+<Base
+  title="Projects"
+  description={description}
+  path="/projects"
+  width="wide"
+  jsonLdExtra={[
+    breadcrumbList([
+      { name: "Home", path: "/" },
+      { name: "Projects", path: "/projects" },
+    ]),
+  ]}
+>
+  <Crumbs items={[{ href: "/", label: "Home" }, { label: "Projects" }]} />
   <h1>Projects</h1>
   <p>{description}</p>
+  <p>
+    The same work, grouped by the kind of project, is on the <a href="/ventures">ventures page</a>.
+  </p>
+  <nav class="jump" aria-label="Project status">
+    <ul>
+      {
+        groups.map((group) => (
+          <li>
+            <a href={`#status-${group.status}`}>{statusLabel(group.status)}</a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
   {
     groups.map((group) => (
-      <section>
+      <section id={`status-${group.status}`}>
         <h2>{statusLabel(group.status)}</h2>
-        {group.categories.map((category) => (
-          <section>
-            <p class="kicker">{categoryLabel(category.category)}</p>
-            <div class="cards">
-              {category.projects.map((project) => (
-                <ProjectCard project={project} />
-              ))}
-            </div>
-          </section>
-        ))}
+        <div class="cards">
+          {group.categories.flatMap((category) => category.projects).map((project) => (
+            <ProjectCard project={project} />
+          ))}
+        </div>
       </section>
     ))
   }

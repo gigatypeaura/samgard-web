@@ -8,9 +8,9 @@ export function llmsTxt(): string {
   });
   return `# Samgard
 
-> Samgard is an umbrella company. This site, ${SITE.url}, explains the name and points to the projects under it.
+> Samgard is an umbrella company. This site, ${SITE.url}, explains the name, marks what is live, and points to the projects under it.
 
-The word comes from Old Norse saman (together) and garðr (a yard or homestead).
+The word comes from Old Norse saman (together) and garðr (a yard or homestead). The public aim is a yard of projects that stay useful to people: a place to share, a place to learn, and a place to keep a life story in someone's own words. Each project keeps its own name. Status labels stay honest.
 
 Live sites include MemeCorp (https://memecorp.us), Singularity Match (https://singularitymatch.com, which forwards to https://memecorp.us/dating), Doge and Dollar (https://www.dogeanddollar.com), Dogecoin Daily (https://dogecoindaily.com), Being and Beings and the Library of People (https://beingandbeings.com), and a PlugnOut preview (https://plugnout.com). Inner Alignment has a site at https://inneralignment.xyz; its books are not published.
 
@@ -55,7 +55,9 @@ Contact: ${SITE.email}
 
 Samgard is an umbrella company for a group of sites and projects, each with its own name.
 The name comes from Old Norse saman (together) and garðr (a yard or homestead).
+The public aim is a yard of projects that stay useful to people: community, learning, and life stories kept with consent.
 This hub explains Samgard and links the work. It is not a replacement for the individual sites.
+Live means a site or page can be opened today. Preview means a site is up and is not an open public service. Building and parked names stay labeled that way.
 
 ## Brands and projects
 

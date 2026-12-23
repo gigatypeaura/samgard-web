@@ -11,6 +11,8 @@ const PATTERNS = [
 ];
 
 /** Sentences that are internal notes, not public facts. */
+const BUILDER_NOTE = new RegExp(`\\b${["lova", "ble"].join("")}\\b`, "i");
+
 const INTERNAL_SENTENCE =
   /idea ledger|house files|ideas map|\bledger\b|internal list|internal notes|internal name|working files|this folder|\bcutover\b|\brailway\b|typed yes|domain renewal|roborent|30daypathtolight|dd poster|owner_head|owner \(internal\)|\bits own head\b|project heads|store head|\bthis head\b|github repository and railway/i;
 
@@ -24,7 +26,7 @@ function dropInternalSentences(text: string): string {
   return text
     .split(/(?<=[.!?])\s+/)
     .map((part) => part.trim())
-    .filter((part) => part && !INTERNAL_SENTENCE.test(part))
+    .filter((part) => part && !INTERNAL_SENTENCE.test(part) && !BUILDER_NOTE.test(part))
     .join(" ");
 }
 

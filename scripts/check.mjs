@@ -87,6 +87,7 @@ const leaked = [
   "ledger",
   "internal name",
   "internal",
+  ["lova", "ble"].join(""),
 ];
 
 const bots = [

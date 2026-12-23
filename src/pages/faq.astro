@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
-import { faqCollection } from "../lib/jsonld";
+import Crumbs from "../components/Crumbs.astro";
+import { breadcrumbList, faqCollection } from "../lib/jsonld";
 import { projects } from "../lib/projects";
 
 const description = "Questions and answers for the public Samgard projects.";
@@ -12,15 +13,38 @@ const items = projects.flatMap((project) =>
 );
 ---
 
-<Base title="Questions" description={description} path="/faq" jsonLdExtra={[faqCollection(items, "/faq")]}>
+<Base
+  title="Questions"
+  description={description}
+  path="/faq"
+  jsonLdExtra={[
+    faqCollection(items, "/faq"),
+    breadcrumbList([
+      { name: "Home", path: "/" },
+      { name: "Questions", path: "/faq" },
+    ]),
+  ]}
+>
+  <Crumbs items={[{ href: "/", label: "Home" }, { label: "Questions" }]} />
   <h1>Questions</h1>
   <p>
     Answers for the public Samgard projects. The same questions sit on each
     <a href="/projects">project page</a>, next to the facts.
   </p>
+  <nav class="jump" aria-label="Projects on this page">
+    <ul>
+      {
+        projects.map((project) => (
+          <li>
+            <a href={`#faq-${project.slug}`}>{project.name}</a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
   {
     projects.map((project) => (
-      <section>
+      <section id={`faq-${project.slug}`}>
         <h2>
           <a href={`/projects/${project.slug}`}>{project.name}</a>
         </h2>

@@ -17,9 +17,15 @@ function current(href: string): "page" | undefined {
 <header class="site-header">
   <div class="bar">
     <a class="wordmark" href="/" aria-current={path === "/" ? "page" : undefined}>
-      <img src="/brand/01-courtyard-gate-bw.svg" alt="Samgard" width="654" height="220" />
+      <img src="/brand/01-courtyard-gate-bw.svg" alt="" width="654" height="220" />
+      <span class="visually-hidden">Samgard</span>
     </a>
-    <nav class="nav" aria-label="Primary">
+    <input class="nav-open" type="checkbox" id="nav-open" aria-controls="primary-nav" />
+    <label class="nav-toggle" for="nav-open">
+      <span class="nav-toggle-open">Menu</span>
+      <span class="nav-toggle-close">Close</span>
+    </label>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
       <ul>
         {
           NAV.map((item) => (
