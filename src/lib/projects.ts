@@ -162,6 +162,14 @@ export function featuredProjects(): PublicProject[] {
     .sort((a, b) => (a.featured_sort ?? 0) - (b.featured_sort ?? 0));
 }
 
+export function liveProjects(): PublicProject[] {
+  return projects.filter((project) => project.status === "live");
+}
+
+export function previewProjects(): PublicProject[] {
+  return projects.filter((project) => project.status === "preview");
+}
+
 export function groupedByStatus(): { status: Status; categories: { category: string; projects: PublicProject[] }[] }[] {
   const unknown = [...new Set(projects.map((project) => project.category))].filter(
     (category) => !CATEGORY_ORDER.includes(category),

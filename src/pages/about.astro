@@ -1,11 +1,24 @@
 ---
 import Base from "../layouts/Base.astro";
+import Crumbs from "../components/Crumbs.astro";
+import { breadcrumbList } from "../lib/jsonld";
 
 const description =
   "Samgard is the umbrella company for a group of sites and projects. Each one keeps its own name.";
 ---
 
-<Base title="What Samgard is" description={description} path="/about">
+<Base
+  title="What Samgard is"
+  description={description}
+  path="/about"
+  jsonLdExtra={[
+    breadcrumbList([
+      { name: "Home", path: "/" },
+      { name: "What Samgard is", path: "/about" },
+    ]),
+  ]}
+>
+  <Crumbs items={[{ href: "/", label: "Home" }, { label: "What Samgard is" }]} />
   <h1>What Samgard is</h1>
   <p>
     Samgard is the umbrella company for a group of sites and projects. Each one keeps its own name. This site exists so
@@ -15,11 +28,21 @@ const description =
     The word is built from Old Norse saman (together) and garðr (a yard or homestead). Together-yard is a fair
     plain-English reading.
   </p>
+  <h2>The public aim</h2>
+  <p>
+    The work under Samgard is meant to stay useful to people. MemeCorp is a shared meme feed. Doge and Dollar is a
+    Dogecoin learning site. Being and Beings helps a person record a life story and decide whether a finished copy is
+    offered to the Library of People. Smaller ventures stay listed with an honest status until they are ready.
+  </p>
+  <p>
+    This hub is the map. It is not a replacement for the individual sites, and it is not a pitch for unfinished ideas.
+  </p>
   <h2>What you will find here</h2>
   <ul>
     <li>Live projects, with a link to the real site when there is one</li>
     <li>Projects still being built or parked, marked honestly</li>
-    <li>A short note on how we work</li>
+    <li>A <a href="/projects">projects list</a> grouped by status, and a <a href="/ventures">ventures list</a> grouped by the work</li>
+    <li>A short note on <a href="/how-we-work">how we work</a></li>
     <li>One email address</li>
   </ul>
   <h2>What you will not find here</h2>

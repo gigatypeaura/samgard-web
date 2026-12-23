@@ -5,7 +5,7 @@ export const SITE = {
   url: SITE_URL,
   email: "admin@dogeanddollar.com",
   description:
-    "Samgard is an umbrella company for a group of sites and projects, each with its own name.",
+    "Samgard is an umbrella company for a group of sites and projects, each with its own name. This hub explains the work, marks what is live, and keeps one public inbox.",
 } as const;
 
 /**

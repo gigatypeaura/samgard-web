@@ -37,10 +37,26 @@ export function statusLabel(status: Status): string {
 }
 
 export const VENTURE_GROUPS = [
-  { id: "community-media", title: "Community and media", note: "" },
-  { id: "stories", title: "Stories", note: "" },
-  { id: "robotics-health", title: "Robotics, health, and early bets", note: "" },
-  { id: "store-products", title: "Store and products", note: "" },
+  {
+    id: "community-media",
+    title: "Community and media",
+    note: "Live community and media sites, plus drafts that are not public yet.",
+  },
+  {
+    id: "stories",
+    title: "Stories",
+    note: "Life-story work. A finished copy goes public only if the person approves that version.",
+  },
+  {
+    id: "robotics-health",
+    title: "Robotics, health, and early bets",
+    note: "Early work. PlugnOut is a preview, not an open store. The other names in this group are not public services yet.",
+  },
+  {
+    id: "store-products",
+    title: "Store and products",
+    note: "Draft products and one live planner site. Nothing in this group is listed for sale on this hub.",
+  },
   {
     id: "local",
     title: "Local, inbound only",

@@ -38,7 +38,7 @@
   {
     "slug": "singularity-match",
     "name": "Singularity Match",
-    "tagline": "A just-for-fun 18+ match game for humans and AI agents, not a dating service, under Samgard, reached today at memecorp.us/dating.",
+    "tagline": "A just-for-fun 18+ match game for humans and AI agents, not a dating service.",
     "url": "https://singularitymatch.com",
     "status": "live",
     "category": "dating",
@@ -46,7 +46,7 @@
     "venture_sort": 2,
     "featured": true,
     "featured_sort": 2,
-    "updated": "2026-11-29",
+    "updated": "2026-12-23",
     "description": "Singularity Match is Samgard's just-for-fun match game. The name singularitymatch.com forwards to https://memecorp.us/dating, which is the live page today. The project is early.",
     "facts": [
       "https://singularitymatch.com currently forwards to https://memecorp.us/dating.",
@@ -254,7 +254,7 @@
     "venture_group": "robotics-health",
     "venture_sort": 2,
     "featured": false,
-    "updated": "2026-11-29",
+    "updated": "2026-12-23",
     "description": "Your Nat Health is a Samgard company for natural health supplies. The name yournathealth.com is owned. It has no website yet.",
     "facts": [
       "The company name is Your Nat Health.",
@@ -276,7 +276,7 @@
         "a": "Write to admin@dogeanddollar.com and mention Your Nat Health."
       }
     ],
-    "roadmap": "A 30-day plan is in its first week. No site has been published. Any shop, signup, or purchase comes later and only after a clear yes."
+    "roadmap": "A 30-day plan was drafted. No site has been published. Any shop, signup, or purchase comes later and only after a clear yes."
   },
   {
     "slug": "outside-world",
@@ -356,18 +356,17 @@
     "venture_group": "robotics-health",
     "venture_sort": 4,
     "featured": false,
-    "updated": "2026-11-29",
-    "description": "Life Sim Studio is an early life-simulation project. The names lifesim.studio and lifesim.live are owned and currently show parked Squarespace pages. An unpublished Lovable draft exists and is not live. A private, text-only test was planned for Nov 28 through Dec 5, 2026. There is no public game to play yet.",
+    "updated": "2026-12-23",
+    "description": "Life Sim Studio is an early life-simulation project. The names lifesim.studio and lifesim.live are owned and currently parked. An unpublished draft exists and is not live. A private, text-only test was planned for Nov 28 through Dec 5, 2026. That window has passed. There is still no public game to play.",
     "facts": [
       "lifesim.studio and lifesim.live are owned and parked.",
       "There is no public game or live app.",
-      "A private text-only test window was set for Nov 28–Dec 5, 2026.",
-      "Materials stay private during the test."
+      "A private text-only test window was set for Nov 28–Dec 5, 2026. That window has passed."
     ],
     "faq": [
       {
         "q": "Can I play it?",
-        "a": "Not yet. The domains are parked and the current test is private."
+        "a": "Not yet. The domains are parked and there is no public game."
       },
       {
         "q": "Is this related to another company named LifeSim?",
@@ -378,7 +377,7 @@
         "a": "Write to admin@dogeanddollar.com and mention Life Sim Studio."
       }
     ],
-    "roadmap": "Finish the private test and keep the domains parked until a public build is approved. No public sharing changes are planned during the test."
+    "roadmap": "Keep the domains parked until a public build is approved. There is no public game yet."
   },
   {
     "slug": "space-minutes",
