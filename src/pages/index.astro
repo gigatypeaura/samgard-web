@@ -1,17 +1,25 @@
 ---
 import Base from "../layouts/Base.astro";
 import ProjectCard from "../components/ProjectCard.astro";
-import { featuredProjects, liveProjects, previewProjects } from "../lib/projects";
-import { SITE, mailto, siteLabel } from "../lib/site";
+import { productNode } from "../lib/jsonld";
+import { featuredProjects, getProject, liveProjects, previewProjects } from "../lib/projects";
+import { BEING_AND_BEINGS_YOUTUBE, SITE, mailto, siteLabel } from "../lib/site";
 
 const featured = featuredProjects();
 const live = liveProjects();
 const preview = previewProjects();
+const flagship = getProject("being-and-beings");
 const description =
   "Samgard is the company behind a set of sites and projects, each with its own name. This page is the front door.";
 ---
 
-<Base title="Samgard" description={description} path="/" width="wide">
+<Base
+  title="Samgard"
+  description={description}
+  path="/"
+  width="wide"
+  jsonLdExtra={flagship ? [productNode(flagship)] : []}
+>
   <div class="hero">
     <div class="hero-inner">
       <p class="kicker">Together-yard</p>
@@ -26,6 +34,7 @@ const description =
         still being built.
       </p>
       <p class="hero-links">
+        <a href="/projects/being-and-beings">Being and Beings</a>
         <a href="/projects">See the projects</a>
         <a href="/ventures">See the ventures</a>
         <a href="/contact">Get in touch</a>
@@ -33,11 +42,38 @@ const description =
     </div>
   </div>
 
+  {
+    flagship && (
+      <section class="flagship" aria-labelledby="flagship-heading">
+        <p class="kicker">Lead flagship</p>
+        <h2 id="flagship-heading">Being and Beings</h2>
+        <p class="lede">{flagship.tagline}</p>
+        <p>
+          Relatives write a family memory book together. The finished work is a digital book file. Living Editions keep
+          one permanent page for the latest edition. A recording and photo set can also become a three-tier family
+          documentary video archive. Watch the U.S. Presidents and Voices of History series and the John Allison Myers
+          pilot on YouTube.
+        </p>
+        <p class="hero-links">
+          {flagship.url && (
+            <a href={flagship.url} rel="noopener noreferrer">
+              {siteLabel(flagship.url)}
+            </a>
+          )}
+          <a href={BEING_AND_BEINGS_YOUTUBE} rel="noopener noreferrer">
+            YouTube @beingandbeings
+          </a>
+          <a href="/projects/being-and-beings">Project page</a>
+        </p>
+      </section>
+    )
+  }
+
   <div class="wrap-narrow">
     <h2>What Samgard is</h2>
     <p>
-      Samgard is an umbrella company. It stands behind community sites, a just-for-fun match game, Dogecoin news and learning,
-      life-story work, and a set of smaller ventures still taking shape.
+      Samgard is an umbrella company. It stands behind Being and Beings, community sites, a just-for-fun match game,
+      Dogecoin news, a Doge and Dollar testnet design preview, and a set of smaller ventures still taking shape.
     </p>
     <p>
       The name comes from Old Norse saman, together, and garðr, a yard or homestead. Together-yard.
@@ -46,8 +82,9 @@ const description =
     <h2>What the work is for</h2>
     <p>
       The public aim is a yard of projects that stay useful to people. Some are places to share. Some are places to learn.
-      Being and Beings is a place to keep a life story in a person's own words. A finished copy goes public only if that
-      person says yes to a specific version.
+      Being and Beings is the lead flagship: collaborative family memory books delivered as a digital book file, Living
+      Editions, and a three-tier family documentary video archive. A book stays private unless the keeper asks for
+      something else.
     </p>
     <p>
       Each project keeps its own name. This hub tells you which ones you can open today, which ones are still a preview,
@@ -61,7 +98,8 @@ const description =
 
   <h2>Open today</h2>
   <p>
-    Live means you can open the site today. These are the live Samgard sites, plus the PlugnOut preview.
+    Live means you can open the site today. Preview means the site is up and is not an open public service, or it is a
+    design preview. These are the live Samgard sites, plus the Doge and Dollar and PlugnOut previews.
   </p>
   <ul class="live-list">
     {
@@ -99,8 +137,8 @@ const description =
 
   <h2>Featured projects</h2>
   <p>
-    Live means you can open the site today. Preview means the site is up and is not an open public service. The full
-    set lives on the <a href="/projects">projects page</a>.
+    Live means you can open the site today. Preview means the site is up and is not an open public service, or it is a
+    design preview. The full set lives on the <a href="/projects">projects page</a>.
   </p>
   <div class="cards">
     {featured.map((project) => <ProjectCard project={project} />)}
@@ -109,8 +147,8 @@ const description =
   <div class="wrap-narrow">
     <h2>Also under way</h2>
     <p>
-      Kids books, local inbound help in the St. Augustine area, a storefront for files other projects make, and several
-      drafts that are not public yet. See the <a href="/projects">full list</a> or the
+      Future President, kids books, local inbound help in the St. Augustine area, a storefront for files other projects
+      make, and several drafts that are not public yet. See the <a href="/projects">full list</a> or the
       <a href="/ventures">ventures grouped by the work</a>.
     </p>
 

@@ -8,16 +8,36 @@ function hasPublicSite(project: PublicProject): boolean {
   return (project.status === "live" || project.status === "preview") && Boolean(project.url);
 }
 
+function workType(project: PublicProject): string | string[] {
+  if (project.slug === "being-and-beings" || project.slug === "inner-alignment") return "Product";
+  if (hasPublicSite(project)) return "CreativeWork";
+  return ["Project", "CreativeWork"];
+}
+
 function workNode(project: PublicProject) {
   const hub = canonical(`/projects/${project.slug}`);
   return {
-    "@type": hasPublicSite(project) ? "CreativeWork" : ["Project", "CreativeWork"],
+    "@type": workType(project),
     "@id": `${hub}#work`,
     name: project.name,
     description: project.tagline,
     url: project.url ?? hub,
     creator: { "@id": ORG_ID },
+    brand: { "@id": ORG_ID },
     isPartOf: { "@id": ORG_ID },
+  };
+}
+
+export function productNode(project: PublicProject) {
+  const hub = canonical(`/projects/${project.slug}`);
+  return {
+    "@type": "Product",
+    "@id": `${hub}#product`,
+    name: project.name,
+    description: project.description,
+    url: project.url ?? hub,
+    brand: { "@id": ORG_ID },
+    manufacturer: { "@id": ORG_ID },
   };
 }
 
@@ -31,9 +51,11 @@ function subOrganization(project: PublicProject) {
     description: project.tagline,
     parentOrganization: { "@id": ORG_ID },
   };
-  if (social.length && project.url) {
-    node.sameAs = [...social, project.url];
-  }
+  const extra = [project.url, ...(project.links ?? []).map((link) => link.url)].filter(
+    (value): value is string => Boolean(value),
+  );
+  const sameAs = [...new Set([...social, ...extra])];
+  if (sameAs.length) node.sameAs = sameAs;
   return node;
 }
 

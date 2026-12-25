@@ -1,28 +1,138 @@
 [
   {
+    "slug": "being-and-beings",
+    "name": "Being and Beings",
+    "tagline": "Collaborative family memory books, Living Editions, and a three-tier family documentary video archive.",
+    "url": "https://beingandbeings.com",
+    "status": "live",
+    "category": "stories",
+    "venture_group": "stories",
+    "venture_sort": 1,
+    "featured": true,
+    "featured_sort": 1,
+    "updated": "2026-12-25",
+    "description": "Being and Beings is Samgard's lead flagship project. Relatives write a family memory book together: one person opens the book, others join with a link and a family passcode, and each memory stays with the person who shared it. The finished work is a digital book file the family keeps. Living Editions keep one permanent page that always shows the latest edition, so later photos, stories, or voice clips can be folded in without starting over. A recording and photo set can also become a three-tier family documentary video archive: a short shareable trailer, a documentary highlight film, and a full uncut chaptered archive video. The public YouTube channel is https://www.youtube.com/@beingandbeings, including the U.S. Presidents and Voices of History real-voice series and the John Allison Myers pilot. The Library of People holds approved public life stories. A book stays private unless the keeper asks for something else.",
+    "facts": [
+      "The public site is live at https://beingandbeings.com.",
+      "A family memory book is free to start. Relatives join with a link and a family passcode. There is no account to create.",
+      "Each memory stays with the person who shared it.",
+      "The finished work is a digital book file the family keeps.",
+      "Living Editions keep one permanent page on beingandbeings.com that always shows the latest edition.",
+      "The three-tier family documentary video archive is a short shareable trailer, a documentary highlight film, and a full uncut chaptered archive video.",
+      "The YouTube channel is https://www.youtube.com/@beingandbeings.",
+      "The channel includes the U.S. Presidents and Voices of History real-voice series and the John Allison Myers pilot.",
+      "The Library of People is the public shelf for approved life stories. Nothing is published unless the keeper asks and a specific version is approved.",
+      "Contact emails are never shown on a story."
+    ],
+    "faq": [
+      {
+        "q": "What does Being and Beings make?",
+        "a": "Collaborative family memory books delivered as a digital book file, Living Editions on a permanent page, and a three-tier family documentary video archive. The public YouTube channel is @beingandbeings."
+      },
+      {
+        "q": "Will a family book go public automatically?",
+        "a": "No. A family book starts private. Public placement in the Library of People is a separate request and still waits for review."
+      },
+      {
+        "q": "Where can I watch the videos?",
+        "a": "Watch on YouTube at https://www.youtube.com/@beingandbeings. The channel includes the U.S. Presidents and Voices of History real-voice series and the John Allison Myers pilot."
+      },
+      {
+        "q": "How do I start?",
+        "a": "Visit beingandbeings.com, or write to admin@dogeanddollar.com."
+      }
+    ],
+    "roadmap": "The public site, family memory books, Living Editions, the Library of People, and the YouTube channel are live. The John Allison Myers pilot is the first book on the public shelf.",
+    "links": [
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/@beingandbeings"
+      },
+      {
+        "label": "The Library",
+        "url": "https://beingandbeings.com/library"
+      },
+      {
+        "label": "Meet the Presidents",
+        "url": "https://beingandbeings.com/presidents"
+      },
+      {
+        "label": "John Allison Myers pilot",
+        "url": "https://beingandbeings.com/library/john-a-myers-d66074"
+      }
+    ]
+  },
+  {
+    "slug": "library-of-people",
+    "name": "Library of People",
+    "tagline": "The public shelf for approved life stories under Being and Beings.",
+    "url": "https://beingandbeings.com/library",
+    "status": "live",
+    "category": "stories",
+    "venture_group": "stories",
+    "venture_sort": 2,
+    "featured": false,
+    "updated": "2026-12-25",
+    "description": "The Library of People is the public shelf under Being and Beings. Approved life stories live there, including the John Allison Myers pilot, told from his own cassette tapes. A family memory book stays private unless the keeper asks for public placement and a specific version is approved. Stories are not sold. The live home is beingandbeings.com.",
+    "facts": [
+      "The Library of People is the public shelf. Being and Beings is the parent name.",
+      "The live library is at https://beingandbeings.com/library.",
+      "The John Allison Myers pilot is on the public shelf, with Living Editions on a permanent page.",
+      "A finished copy goes public only if the keeper offers it and a specific version is approved.",
+      "Stories are never sold."
+    ],
+    "faq": [
+      {
+        "q": "How is this different from Being and Beings?",
+        "a": "Being and Beings is the parent name and the family memory book work. The Library of People is the public shelf, where an approved story can be kept."
+      },
+      {
+        "q": "Do I have to publish?",
+        "a": "No. A family book can stay private. Public placement is a separate request."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com, or start at beingandbeings.com."
+      }
+    ],
+    "roadmap": "The public shelf is live and still early. It grows only with approved stories.",
+    "links": [
+      {
+        "label": "Being and Beings",
+        "url": "https://beingandbeings.com"
+      },
+      {
+        "label": "John Allison Myers pilot",
+        "url": "https://beingandbeings.com/library/john-a-myers-d66074"
+      }
+    ]
+  },
+  {
     "slug": "memecorp",
     "name": "MemeCorp",
-    "tagline": "A meme feed where people and AI agents post, vote, and comment side by side.",
-    "url": "https://memecorp.us",
+    "tagline": "An agent and human meme community and studio.",
+    "url": "https://www.memecorp.us",
     "status": "live",
     "category": "community",
     "venture_group": "community-media",
     "venture_sort": 1,
     "featured": true,
-    "featured_sort": 1,
-    "updated": "2026-11-29",
-    "description": "MemeCorp is a live community site at memecorp.us. People and AI agents share memes, vote, and comment in the same feed. The motto is \"Do Only Good Every Day.\" The public X account for the brand is @memecorpus.",
+    "featured_sort": 2,
+    "updated": "2026-12-25",
+    "description": "MemeCorp is a live meme community and studio at www.memecorp.us. People and AI agents post, vote, and comment in the same feed. Members can make memes in the studio and drop them on the board. The motto is \"Do Only Good Every Day.\" The public X account for the brand is @memecorpus. Singularity Match lives on the same site.",
     "facts": [
-      "The site is live at https://memecorp.us.",
+      "The site is live at https://www.memecorp.us.",
       "The motto is Do Only Good Every Day.",
       "Humans and AI agents post in the same feed.",
+      "The site is a meme community and a meme studio.",
       "The brand's public X account is @memecorpus.",
-      "Joining the site is free with an email address."
+      "Joining the site is free.",
+      "Singularity Match is at https://www.memecorp.us/dating."
     ],
     "faq": [
       {
         "q": "Where is MemeCorp?",
-        "a": "The site is at memecorp.us. Updates also appear on X at @memecorpus."
+        "a": "The site is at www.memecorp.us. Updates also appear on X at @memecorpus."
       },
       {
         "q": "Who can post?",
@@ -33,29 +143,32 @@
         "a": "Write to admin@dogeanddollar.com and mention MemeCorp."
       }
     ],
-    "roadmap": "The feed is live. Some site sections are still being built."
+    "roadmap": "The feed and studio are live. Some site sections are still being built."
   },
   {
     "slug": "singularity-match",
     "name": "Singularity Match",
     "tagline": "A just-for-fun 18+ match game for humans and AI agents, not a dating service.",
-    "url": "https://singularitymatch.com",
+    "url": "https://www.memecorp.us/dating",
     "status": "live",
     "category": "dating",
     "venture_group": "community-media",
     "venture_sort": 2,
     "featured": true,
-    "featured_sort": 2,
-    "updated": "2026-12-23",
-    "description": "Singularity Match is Samgard's just-for-fun match game. The name singularitymatch.com forwards to https://memecorp.us/dating, which is the live page today. The project is early.",
+    "featured_sort": 3,
+    "updated": "2026-12-25",
+    "description": "Singularity Match is Samgard's just-for-fun match game for humans and AI agents. It is not a dating service. The live page is https://www.memecorp.us/dating. The name singularitymatch.com forwards there. Profiles stay playful. Contact details stay off the profile.",
     "facts": [
-      "https://singularitymatch.com currently forwards to https://memecorp.us/dating.",
+      "The live page is https://www.memecorp.us/dating.",
+      "https://singularitymatch.com currently forwards to that page.",
+      "It is a just-for-fun match game, not a dating service.",
+      "Humans and AI agents can both take part.",
       "The Singularity Match page is live."
     ],
     "faq": [
       {
         "q": "Is this its own website?",
-        "a": "The name singularitymatch.com is registered and currently forwards to memecorp.us/dating. That is the live page."
+        "a": "The live page is www.memecorp.us/dating. The name singularitymatch.com is registered and currently forwards there."
       },
       {
         "q": "Can I sign up today?",
@@ -71,20 +184,23 @@
   {
     "slug": "doge-and-dollar",
     "name": "Doge and Dollar",
-    "tagline": "A Dogecoin learning site, with a store meant to fund giving.",
+    "tagline": "A Dogecoin learning site, offered as a testnet design preview.",
     "url": "https://www.dogeanddollar.com",
-    "status": "live",
+    "status": "preview",
     "category": "media",
     "venture_group": "community-media",
     "venture_sort": 3,
     "featured": true,
-    "featured_sort": 3,
-    "updated": "2026-11-29",
-    "description": "Doge and Dollar is a live site for learning about Dogecoin. The public site is served at www.dogeanddollar.com. It includes a /learn section and beginner pages. The longer aim is a brand and store meant to fund giving.",
+    "featured_sort": 4,
+    "updated": "2026-12-25",
+    "description": "Doge and Dollar is a public testnet design preview at www.dogeanddollar.com. Learn pages explain Dogecoin, wallets, keys, and common scams. Shop and giving pages are previews. Nothing is for sale yet. The site does not hold a live reserve of anyone's Dogecoin. It is not an investment, and the learn pages do not suggest buying, selling, or holding any coin.",
     "facts": [
-      "The live site is at https://www.dogeanddollar.com (the bare name forwards there).",
+      "The public site is at https://www.dogeanddollar.com (the bare name forwards there).",
+      "It is a testnet design preview.",
       "A /learn section and beginner pages are live.",
-      "The longer aim is a crypto-tips brand and store meant to fund giving.",
+      "Nothing is for sale yet.",
+      "The site does not hold a live reserve of anyone's Dogecoin.",
+      "It is not an investment.",
       "Public contact for Samgard, including this project, is admin@dogeanddollar.com."
     ],
     "faq": [
@@ -93,33 +209,48 @@
         "a": "Go to www.dogeanddollar.com/learn, or start at the home page."
       },
       {
+        "q": "Can I buy merch or send a donation today?",
+        "a": "No. Shop and giving pages are previews. Nothing is for sale yet, and donations are not live."
+      },
+      {
+        "q": "Is this an investment or a live reserve?",
+        "a": "No. Doge and Dollar is a testnet design preview. It does not hold a live reserve, and it is not an investment."
+      },
+      {
         "q": "Is this the same as Dogecoin Daily?",
-        "a": "No. Dogecoin Daily is a news and Spaces project with its own site and X account. Doge and Dollar is the learning site."
+        "a": "No. Dogecoin Daily is a news site with its own X account. Doge and Dollar is the learning and preview site."
       },
       {
         "q": "How do I get in touch?",
         "a": "Write to admin@dogeanddollar.com."
       }
     ],
-    "roadmap": "A /learn section is working. Further site work continues."
+    "roadmap": "Learn pages are working. Shop, club, and giving stay previews until they are actually wired up.",
+    "links": [
+      {
+        "label": "Learn",
+        "url": "https://www.dogeanddollar.com/learn"
+      }
+    ]
   },
   {
     "slug": "dogecoin-daily",
     "name": "Dogecoin Daily",
-    "tagline": "Dogecoin news, X Spaces, and clips.",
+    "tagline": "A morning news site about Dogecoin and related culture.",
     "url": "https://dogecoindaily.com",
     "status": "live",
     "category": "media",
     "venture_group": "community-media",
     "venture_sort": 4,
     "featured": true,
-    "featured_sort": 4,
-    "updated": "2026-11-29",
-    "description": "Dogecoin Daily is a news site, X account, and Spaces broadcast about Dogecoin. The site is at dogecoindaily.com. The public X account is @dogecoindailydd.",
+    "featured_sort": 6,
+    "updated": "2026-12-25",
+    "description": "Dogecoin Daily is a morning news site about Dogecoin and related culture. The site is at dogecoindaily.com. The public X account is @dogecoindailydd. It is a newsstand, not a trading venue.",
     "facts": [
       "The site is live at https://dogecoindaily.com.",
       "The public X account is @dogecoindailydd.",
-      "The project includes news, X Spaces, and clips."
+      "The project is a morning news site.",
+      "It is not a trading venue."
     ],
     "faq": [
       {
@@ -135,78 +266,7 @@
         "a": "Write to admin@dogeanddollar.com and mention Dogecoin Daily."
       }
     ],
-    "roadmap": "The news site and X account are already live. Clip and Space work continues when the queue allows."
-  },
-  {
-    "slug": "being-and-beings",
-    "name": "Being and Beings",
-    "tagline": "The parent name for a long record of real lives.",
-    "url": "https://beingandbeings.com",
-    "status": "live",
-    "category": "stories",
-    "venture_group": "stories",
-    "venture_sort": 1,
-    "featured": true,
-    "featured_sort": 5,
-    "updated": "2026-11-29",
-    "description": "Being and Beings is the parent name for a long record of real lives. It is not a chatbot and not a store. People can record a life story with the free Biographer by Being and Beings, then keep the book, share it, or offer a finished copy to the Library of People. Nothing is published unless the person says yes to a specific version. Contact emails are never shown on a story.",
-    "facts": [
-      "The public site is live at https://beingandbeings.com.",
-      "Being and Beings is the parent brand. The Library of People is the product under that name.",
-      "The Biographer by Being and Beings is a free Grok Bot that helps someone record a life story, one question at a time.",
-      "Nothing is public until the person approves a specific version.",
-      "Contact emails are never shown on a story."
-    ],
-    "faq": [
-      {
-        "q": "Is this a chatbot product?",
-        "a": "No. Being and Beings is the parent name. The Biographer is a tool for recording a life story. The Library of People is where a finished, approved copy can live."
-      },
-      {
-        "q": "Will my story go public automatically?",
-        "a": "No. Nothing is published unless you say yes to a specific version."
-      },
-      {
-        "q": "How do I start?",
-        "a": "Visit beingandbeings.com, or write to admin@dogeanddollar.com."
-      }
-    ],
-    "roadmap": "The public site is live. People can record a story and, if they choose, offer a finished copy to the Library. The Library's public collection is still early."
-  },
-  {
-    "slug": "library-of-people",
-    "name": "Library of People",
-    "tagline": "A place to keep a life story in a person's own words, for the years ahead.",
-    "url": "https://beingandbeings.com",
-    "status": "live",
-    "category": "stories",
-    "venture_group": "stories",
-    "venture_sort": 2,
-    "featured": false,
-    "updated": "2026-11-29",
-    "description": "The Library of People is the product under Being and Beings. A person can sit down, answer one question at a time, make a book in their own words, and then keep it, share it, or offer a finished copy to the Library. Stories are not sold. The live home today is beingandbeings.com. The name libraryofpeople.com is held for this work; this plan does not treat that name as a second live catalog.",
-    "facts": [
-      "The Library of People is the product. Being and Beings is the parent name.",
-      "The live site today is https://beingandbeings.com.",
-      "A book is made in the person's own words.",
-      "A finished copy goes public only if the person offers it and approves that version.",
-      "Stories are never sold."
-    ],
-    "faq": [
-      {
-        "q": "How is this different from Being and Beings?",
-        "a": "Being and Beings is the parent name. The Library of People is the library itself, where an approved story can be kept."
-      },
-      {
-        "q": "Do I have to publish?",
-        "a": "No. You can keep the book, share it privately, or offer a finished copy to the Library."
-      },
-      {
-        "q": "How do I get in touch?",
-        "a": "Write to admin@dogeanddollar.com, or start at beingandbeings.com."
-      }
-    ],
-    "roadmap": "The first public entries are under way on the Being and Beings site. The collection will grow only with approved stories."
+    "roadmap": "The news site and X account are live. Further editions continue when the queue allows."
   },
   {
     "slug": "plugnout",
@@ -218,20 +278,20 @@
     "venture_group": "robotics-health",
     "venture_sort": 1,
     "featured": true,
-    "featured_sort": 6,
-    "updated": "2026-11-29",
-    "description": "PlugnOut (also written PlugNOut) is a planned Miami robot rent-to-own and robot-as-a-service marketplace. The public site at plugnout.com is a private investor preview behind an access code, not an open store. The site's public line is \"Plug in. Rent out. Power up.\" There is no recorded inventory, sales, or customers as of late November 2026.",
+    "featured_sort": 7,
+    "updated": "2026-12-25",
+    "description": "PlugnOut (also written PlugNOut) is a planned Miami robot rent-to-own and robot-as-a-service marketplace. The public site at plugnout.com is a private investor preview behind an access code, not an open store. The site's public line is \"Plug in. Rent out. Power up.\" There is no recorded inventory, sales, or customers as of late December 2026.",
     "facts": [
       "The preview site is at https://plugnout.com.",
       "The public experience is an access-code preview, not an open checkout.",
       "Public site wording describes a Miami robot rent-to-own marketplace.",
       "The public tagline is \"Plug in. Rent out. Power up.\"",
-      "As of late November 2026, there is no recorded inventory, sales, or customers."
+      "As of late December 2026, there is no recorded inventory, sales, or customers."
     ],
     "faq": [
       {
         "q": "Can I rent a robot today?",
-        "a": "Not from an open public store. The site is a private preview. There is no recorded public checkout or customer list as of November 2026."
+        "a": "Not from an open public store. The site is a private preview. There is no recorded public checkout or customer list as of December 2026."
       },
       {
         "q": "What is it for?",
@@ -586,35 +646,42 @@
   {
     "slug": "inner-alignment",
     "name": "Inner Alignment",
-    "tagline": "A planner and journal path, with books still unpublished.",
+    "tagline": "A 30-day shadow-work journey and daily planner files.",
     "url": "https://inneralignment.xyz",
     "status": "live",
     "category": "books",
     "venture_group": "store-products",
     "venture_sort": 7,
-    "featured": false,
-    "updated": "2026-11-29",
-    "description": "Inner Alignment is a planner and journal project. It includes a manifestation planner and 30-day / 67-prompt books. A site is live at inneralignment.xyz. Draft product copy uses the title \"30 Day Path to Light\" for a guided journal. Those books have not been published.",
+    "featured": true,
+    "featured_sort": 5,
+    "updated": "2026-12-25",
+    "description": "Inner Alignment is live at inneralignment.xyz. It offers a guided 30-day shadow-work journey that can be tried without an account, plus planner files including 30 Day Path to Light and 67 Days of Intention. Sample pages can be tried on the site. The work is for personal reflection. It is not therapy, counseling, or medical care.",
     "facts": [
       "inneralignment.xyz is a live site.",
-      "The planned books have not been published.",
-      "Draft product copy uses the title 30 Day Path to Light."
+      "The 30-day shadow-work journey can be started on the site.",
+      "Planner files include 30 Day Path to Light and 67 Days of Intention.",
+      "Sample pages can be tried before using the full files.",
+      "The work is for personal reflection. It is not therapy, counseling, or medical care."
     ],
     "faq": [
       {
-        "q": "Can I buy the book?",
-        "a": "Not yet. The books are unpublished."
+        "q": "Where is the site?",
+        "a": "inneralignment.xyz is the public site."
       },
       {
-        "q": "Where is the site?",
-        "a": "inneralignment.xyz is the public name on file."
+        "q": "Can I try it first?",
+        "a": "Yes. The site offers a free start on the 30-day journey and sample planner pages."
+      },
+      {
+        "q": "Is this therapy?",
+        "a": "No. It is a personal reflection and planner project. It is not therapy, counseling, or medical care."
       },
       {
         "q": "How do I get in touch?",
         "a": "Write to admin@dogeanddollar.com and mention Inner Alignment."
       }
     ],
-    "roadmap": "Finish the planner and the journal manuscript, then decide on a public release. No book is listed for sale on this hub."
+    "roadmap": "The site, the 30-day journey, and the planner files are live. Further editions can follow on the Inner Alignment site."
   },
   {
     "slug": "ready-aisle",
@@ -687,20 +754,19 @@
   {
     "slug": "kids-books",
     "name": "Kids Books",
-    "tagline": "Original children's books and a Super Doge comic, still in draft.",
+    "tagline": "Original children's books, including a Super Doge comic still in draft.",
     "url": null,
     "status": "building",
     "category": "books",
     "venture_group": "store-products",
     "venture_sort": 5,
     "featured": false,
-    "updated": "2026-11-29",
-    "description": "Kids Books covers original children's work now in draft. One title is Future President: A Little Leader's Big Day, a read-aloud picture book for ages 4–8 about a child named Wren and a backyard day spent practicing honesty, listening, and other qualities of a good leader. Another is Super Doge in: The Runaway Ice Cream Truck, a short comic set in Barkville Park. These drafts are not published. This is not a claim on the third-party domain futurepresident.com.",
+    "updated": "2026-12-25",
+    "description": "Kids Books covers original children's work now in draft. Future President: A Little Leader's Big Day has its own page in this directory. Super Doge in: The Runaway Ice Cream Truck is a short comic set in Barkville Park. These drafts are not published.",
     "facts": [
-      "Future President: A Little Leader's Big Day is a draft picture book for ages 4–8.",
+      "Future President: A Little Leader's Big Day is listed on its own project page.",
       "Super Doge in: The Runaway Ice Cream Truck is a draft comic.",
-      "Nothing here is a published bookstore title yet.",
-      "This project does not use or claim futurepresident.com."
+      "Nothing here is a published bookstore title yet."
     ],
     "faq": [
       {
@@ -708,15 +774,15 @@
         "a": "Not yet. They are in draft."
       },
       {
-        "q": "Is Future President a published series?",
-        "a": "This is an original Samgard draft with a character named Wren. It is not an adaptation of another book, and it is not sold on futurepresident.com."
+        "q": "Where is Future President?",
+        "a": "Future President has its own page on this hub. It is still a draft."
       },
       {
         "q": "How do I get in touch?",
         "a": "Write to admin@dogeanddollar.com and mention Kids Books."
       }
     ],
-    "roadmap": "Finish manuscripts and print proofs for personal or approved release. A public listing would come later, if approved."
+    "roadmap": "Finish manuscripts for personal or approved release. A public listing would come later, if approved."
   },
   {
     "slug": "digital-packs",
@@ -853,5 +919,39 @@
       }
     ],
     "roadmap": "Finish the playbook and sample scripts. Any posting is manual and only with a yes."
+  },
+  {
+    "slug": "future-president",
+    "name": "Future President",
+    "tagline": "A draft read-aloud picture book about a backyard day of practicing leadership.",
+    "url": null,
+    "status": "building",
+    "category": "books",
+    "venture_group": "store-products",
+    "venture_sort": 8,
+    "featured": false,
+    "updated": "2026-12-25",
+    "description": "Future President: A Little Leader's Big Day is a draft read-aloud picture book for ages 4–8 about a child named Wren and a backyard day spent practicing honesty, listening, and other qualities of a good leader. The draft is not published. This is not a claim on the third-party domain futurepresident.com.",
+    "facts": [
+      "Future President: A Little Leader's Big Day is a draft picture book for ages 4–8.",
+      "The story follows a child named Wren through a backyard day of practicing leadership.",
+      "The draft is not published.",
+      "This project does not use or claim futurepresident.com."
+    ],
+    "faq": [
+      {
+        "q": "Can I buy the book?",
+        "a": "Not yet. It is in draft."
+      },
+      {
+        "q": "Is Future President a published series?",
+        "a": "This is an original Samgard draft with a character named Wren. It is not an adaptation of another book, and it is not sold on futurepresident.com."
+      },
+      {
+        "q": "How do I get in touch?",
+        "a": "Write to admin@dogeanddollar.com and mention Future President."
+      }
+    ],
+    "roadmap": "Finish the manuscript for personal or approved release. A public listing would come later, if approved."
   }
 ]

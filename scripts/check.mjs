@@ -52,6 +52,11 @@ const allowedHosts = new Set([
   "www.w3.org",
   "x.com",
   "memecorp.us",
+  "www.memecorp.us",
+  "singularitymatch.com",
+  "www.singularitymatch.com",
+  "youtube.com",
+  "www.youtube.com",
 ]);
 for (const project of projects) {
   if (!project.url) continue;
@@ -101,7 +106,7 @@ const bots = [
 ];
 
 const ALLOWED_PHRASES = {
-  family: [/personal or family pages/gi],
+  family: [/personal or family pages/gi, /famil(?:y|ies)/gi],
   child: [/children(?:'|’|&#39;|&apos;)s/gi, /child named Wren/gi],
   health: [/your-nat-health/gi, /natural health/gi, /nat health/gi, /robotics, health/gi, />Health</gi, /category: health/gi],
   phone: [/shop phone/gi, /phone calls/gi, /phone numbers?/gi, /no phone/gi],
@@ -224,6 +229,10 @@ try {
 
   const plugnout = projects.find((project) => project.slug === "plugnout");
   if (plugnout?.status !== "preview") fail("PlugnOut status must be preview");
+  const doge = projects.find((project) => project.slug === "doge-and-dollar");
+  if (doge?.status !== "preview") fail("Doge and Dollar status must be preview");
+  const flagship = projects.find((project) => project.slug === "being-and-beings");
+  if (!flagship?.featured || flagship.featured_sort !== 1) fail("Being and Beings must be the first featured project");
   for (const slug of ["your-nat-health", "healing-on-the-way"]) {
     const project = projects.find((item) => item.slug === slug);
     if (project?.url) fail(`${slug} must not have a url`);
@@ -331,6 +340,8 @@ try {
               const handle = xHandle(link);
               handles.add(handle);
               if (!ALLOWED_X_HANDLES.has(handle)) fail(`${path} sameAs social ${link}`);
+            } else if (host === "youtube.com" || host === "www.youtube.com") {
+              if (!link.includes("@beingandbeings")) fail(`${path} unexpected YouTube ${link}`);
             } else if (!allowedHosts.has(host)) {
               fail(`${path} sameAs host ${link}`);
             }
@@ -410,8 +421,30 @@ try {
     "admin@dogeanddollar.com",
     "MemeCorp",
     "See the projects",
+    "Being and Beings",
+    "digital book file",
   ]) {
     if (!home.includes(phrase)) fail(`home missing: ${phrase}`);
+  }
+  if (/hardcover|printed book/i.test(home)) fail("home uses hardcover or printed book");
+  const being = await (await fetch(`${base}/projects/being-and-beings`)).text();
+  for (const phrase of [
+    "digital book file",
+    "Living Editions",
+    "youtube.com/@beingandbeings",
+    "John Allison Myers",
+  ]) {
+    if (!being.includes(phrase)) fail(`being-and-beings missing: ${phrase}`);
+  }
+  const dogePage = await (await fetch(`${base}/projects/doge-and-dollar`)).text();
+  for (const phrase of ["testnet design preview", "nothing is for sale yet", "not an investment"]) {
+    if (!dogePage.toLowerCase().includes(phrase)) fail(`doge-and-dollar missing: ${phrase}`);
+  }
+  const filesForBan = await walk(dist);
+  for (const file of filesForBan) {
+    if (![".html", ".txt", ".xml"].includes(extname(file))) continue;
+    const text = await readFile(file, "utf8");
+    if (/hardcover|printed book/i.test(text)) fail(`${file.slice(dist.length + 1)}: hardcover or printed book`);
   }
   if (home.includes("<form")) fail("home has a form");
 

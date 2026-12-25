@@ -37,13 +37,14 @@ npm run check
 | `facts` | yes | List of public sentences. |
 | `faq` | yes | List of `{ "q", "a" }`. Shown on the page and emitted as FAQPage JSON-LD. |
 | `roadmap` | yes | Public next-step paragraph. |
+| `links` | no | Extra public `{ "label", "url" }` links shown on the project page. |
 
 Known `category` values: `community`, `dating`, `media`, `stories`, `robotics`, `health`, `store`, `games`, `local`, `books`, `tools`.
 
 ## Status values
 
 - `live` — there is a site or page someone can open today.
-- `preview` — a site is up, and it is not an open public service. PlugnOut is the preview.
+- `preview` — a site is up, and it is not an open public service, or it is a design preview. PlugnOut and Doge and Dollar are previews.
 - `building` — the work is real and is not offered to the public yet.
 - `parked` — the name is held and the public site is not up.
 
@@ -70,7 +71,7 @@ Do not put any of these in those fields:
 - A legal name, phone number, street address, family or child detail, employer, court matter, a person's health, or private money
 - Price, prize, payout, or treasury wording on MemeCorp or Dogecoin Daily
 - Writer notes such as "this page does not discuss prices" or "do not mention prizes". Leave the topic out.
-- Any social account besides the ones already on the site: X [@memecorpus](https://x.com/memecorpus), X [@dogecoindailydd](https://x.com/dogecoindailydd), and the official Samgard account X [@SamgardHQ](https://x.com/SamgardHQ). That handle is pending transfer to [@samgard](https://x.com/samgard).
+- Any social account besides the ones already on the site: X [@memecorpus](https://x.com/memecorpus), X [@dogecoindailydd](https://x.com/dogecoindailydd), the official Samgard account X [@SamgardHQ](https://x.com/SamgardHQ), and the Being and Beings YouTube channel [https://www.youtube.com/@beingandbeings](https://www.youtube.com/@beingandbeings). The Samgard X handle is pending transfer to [@samgard](https://x.com/samgard).
 
 The build drops those writer notes if they are pasted back into a public field. Prefer not to write them.
 

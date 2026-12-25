@@ -5,7 +5,7 @@ export const SITE = {
   url: SITE_URL,
   email: "admin@dogeanddollar.com",
   description:
-    "Samgard is an umbrella company for a group of sites and projects, each with its own name. This hub explains the work, marks what is live, and keeps one public inbox.",
+    "Samgard is an umbrella company for a group of sites and projects, each with its own name. Being and Beings is the lead flagship. This hub explains the work, marks what is live, and keeps one public inbox.",
 } as const;
 
 /**
@@ -15,16 +15,20 @@ export const SITE = {
  */
 export const SAMGARD_X = "https://x.com/SamgardHQ" as const;
 
+export const BEING_AND_BEINGS_YOUTUBE = "https://www.youtube.com/@beingandbeings" as const;
+
 /** The only social profiles allowed on this site. */
 export const ALLOWED_SOCIAL = [
   "https://x.com/memecorpus",
   "https://x.com/dogecoindailydd",
   SAMGARD_X,
+  BEING_AND_BEINGS_YOUTUBE,
 ] as const;
 
 export const PROJECT_SOCIAL: Record<string, readonly string[]> = {
   memecorp: ["https://x.com/memecorpus"],
   "dogecoin-daily": ["https://x.com/dogecoindailydd"],
+  "being-and-beings": [BEING_AND_BEINGS_YOUTUBE],
 };
 
 export const NAV = [

@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { categoryLabel, statusLabel } from "../../lib/labels";
-import { breadcrumbList, faqPage } from "../../lib/jsonld";
+import { breadcrumbList, faqPage, productNode } from "../../lib/jsonld";
 import { projects, type PublicProject } from "../../lib/projects";
 import { SITE, mailto, siteLabel } from "../../lib/site";
 
@@ -18,6 +18,7 @@ interface Props {
 
 const { project } = Astro.props;
 const path = `/projects/${project.slug}`;
+const showProduct = project.slug === "being-and-beings" || project.slug === "inner-alignment";
 ---
 
 <Base
@@ -25,6 +26,7 @@ const path = `/projects/${project.slug}`;
   description={project.tagline}
   path={path}
   jsonLdExtra={[
+    ...(showProduct ? [productNode(project)] : []),
     faqPage(project),
     breadcrumbList([
       { name: "Home", path: "/" },
@@ -57,6 +59,19 @@ const path = `/projects/${project.slug}`;
             {siteLabel(project.url)}
           </a>
         </p>
+      )
+    }
+    {
+      project.links && project.links.length > 0 && (
+        <ul class="project-links">
+          {project.links.map((link) => (
+            <li>
+              <a href={link.url} rel="noopener noreferrer">
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
       )
     }
     <h2>Facts</h2>

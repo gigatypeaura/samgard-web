@@ -7,6 +7,11 @@ export interface Faq {
   a: string;
 }
 
+export interface ProjectLink {
+  label: string;
+  url: string;
+}
+
 export interface PublicProject {
   slug: string;
   name: string;
@@ -23,6 +28,7 @@ export interface PublicProject {
   facts: string[];
   faq: Faq[];
   roadmap: string;
+  links?: ProjectLink[];
 }
 
 interface RawProject extends Omit<PublicProject, "status" | "venture_group"> {
@@ -115,6 +121,17 @@ function validate(list: RawProject[]): PublicProject[] {
       });
     }
     if (!project.roadmap?.trim()) errors.push(`${where}: roadmap is required`);
+    if (project.links !== undefined) {
+      if (!Array.isArray(project.links)) {
+        errors.push(`${where}: links must be a list`);
+      } else {
+        project.links.forEach((link, index) => {
+          if (!link?.label?.trim() || !/^https:\/\/\S+$/.test(link?.url ?? "")) {
+            errors.push(`${where}: links item ${index + 1} needs a label and an https URL`);
+          }
+        });
+      }
+    }
 
     const slug = project.slug;
     const facts = (project.facts ?? []).map((fact) => scrubPublic(slug, fact)).filter(Boolean);
@@ -138,6 +155,12 @@ function validate(list: RawProject[]): PublicProject[] {
       faq,
       roadmap: scrubPublic(slug, project.roadmap),
     };
+    if (project.links?.length) {
+      published.links = project.links.map((link) => ({
+        label: link.label.trim(),
+        url: link.url,
+      }));
+    }
     if (project.featured && Number.isInteger(project.featured_sort)) {
       published.featured_sort = project.featured_sort;
     }
