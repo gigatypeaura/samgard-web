@@ -40,12 +40,12 @@ export const VENTURE_GROUPS = [
   {
     id: "community-media",
     title: "Community and media",
-    note: "Live community and media sites, plus drafts that are not public yet.",
+    note: "Live community and media sites, a Doge and Dollar testnet design preview, plus drafts that are not public yet.",
   },
   {
     id: "stories",
     title: "Stories",
-    note: "Life-story work. A finished copy goes public only if the person approves that version.",
+    note: "Being and Beings leads this group: family memory books, Living Editions, and a public library of approved life stories.",
   },
   {
     id: "robotics-health",
@@ -55,7 +55,7 @@ export const VENTURE_GROUPS = [
   {
     id: "store-products",
     title: "Store and products",
-    note: "Draft products and one live planner site. Nothing in this group is listed for sale on this hub.",
+    note: "Inner Alignment is live. The other names in this group are drafts and are not listed for sale on this hub.",
   },
   {
     id: "local",
